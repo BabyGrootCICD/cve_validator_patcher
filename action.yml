@@ -35,6 +35,9 @@ inputs:
   auto-merge:
     description: Merge fix PRs automatically once CI is green
     default: "true"
+  reviewers:
+    description: Comma-separated GitHub users to request a review from on every fix PR (assigned instead when they authored it)
+    default: ""
   merge-without-checks:
     description: Also merge fix PRs in repositories that have no CI at all
     default: "false"
@@ -159,6 +162,7 @@ runs:
         IN_REPOS: ${{ inputs.repos }}
         IN_EXCLUDE: ${{ inputs.exclude }}
         IN_TRACKER: ${{ inputs.tracker-repo }}
+        IN_REVIEWERS: ${{ inputs.reviewers }}
       run: |
         set -euo pipefail
         for v in NVD_API_KEY VULNERS_API_KEY ATTACKERKB_API_KEY; do [ -z "${!v}" ] && unset "$v"; done
@@ -179,6 +183,7 @@ runs:
         [ -n "$IN_REPOS" ] && args+=(--repos "$IN_REPOS")
         [ -n "$IN_EXCLUDE" ] && args+=(--exclude "$IN_EXCLUDE")
         [ -n "$IN_TRACKER" ] && args+=(--tracker-repo "$IN_TRACKER")
+        [ -n "$IN_REVIEWERS" ] && args+=(--reviewers "$IN_REVIEWERS")
         [ "${{ inputs.include-forks }}" = "true" ] && args+=(--include-forks)
         [ "${{ inputs.include-archived }}" = "true" ] && args+=(--include-archived)
         [ "${{ inputs.merge-without-checks }}" = "true" ] && args+=(--merge-without-checks)

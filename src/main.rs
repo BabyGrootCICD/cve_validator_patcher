@@ -118,6 +118,9 @@ pub struct Opts {
     poll_minutes: u64,
     #[arg(long, default_value = "vuln-sentinel/security-fixes", global = true)]
     fix_branch: String,
+    /// Comma-separated GitHub users to request a review from on every fix PR.
+    #[arg(long, value_delimiter = ',', global = true)]
+    reviewers: Vec<String>,
     /// Scratch directory for clones (default: $RUNNER_TEMP or ./.vs-work).
     #[arg(long, global = true)]
     workdir: Option<PathBuf>,
@@ -272,6 +275,7 @@ impl App {
                 std::env::var("RUNNER_TEMP").map(|t| PathBuf::from(t).join("vuln-sentinel")).unwrap_or_else(|_| PathBuf::from(".vs-work"))
             }),
             branch: self.opts.fix_branch.clone(),
+            reviewers: self.opts.reviewers.iter().map(|r| r.trim().trim_start_matches('@').to_string()).filter(|r| !r.is_empty()).collect(),
         }
     }
 

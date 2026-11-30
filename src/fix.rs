@@ -29,6 +29,9 @@ pub struct FixCfg {
     pub max_groups_per_repo: usize,
     pub workdir: PathBuf,
     pub branch: String,
+    /// Users asked to review every fix PR (assigned instead when GitHub refuses
+    /// the review request, e.g. because the user authored the PR).
+    pub reviewers: Vec<String>,
 }
 
 #[derive(Debug, Default)]
@@ -316,15 +319,29 @@ fn note_group(state: &mut State, key: &str, note: String) {
     }
 }
 
+/// Repositories with open findings, least-attempted first (then by name), so every
+/// repository gets a turn instead of always the alphabetically first ones.
+fn repo_order(items: &[&Tracked]) -> Vec<String> {
+    let mut tries: BTreeMap<&str, u32> = BTreeMap::new();
+    for t in items.iter().filter(|t| t.status == Status::Open) {
+        let e = tries.entry(t.finding.repo.as_str()).or_insert(u32::MAX);
+        *e = (*e).min(t.fix_attempts);
+    }
+    let mut v: Vec<(u32, &str)> = tries.into_iter().map(|(r, n)| (n, r)).collect();
+    v.sort();
+    v.into_iter().map(|(_, r)| r.to_string()).collect()
+}
+
 pub async fn run(gh: &GitHub, state: &mut State, repos: &HashMap<String, Repo>, cfg: &FixCfg) -> Result<FixStats> {
     let mut stats = FixStats::default();
     let items: Vec<Tracked> = state.unresolved().cloned().collect();
     let refs: Vec<&Tracked> = items.iter().collect();
-    let mut repo_names: Vec<&String> = refs.iter().filter(|t| t.status == Status::Open).map(|t| &t.finding.repo).collect();
-    repo_names.sort();
-    repo_names.dedup();
-
-    for name in repo_names.into_iter().take(cfg.max_repos) {
+    for name in &repo_order(&refs) {
+        // Only repositories we actually try to fix count against the budget, so repos
+        // whose findings are all unfixable or exhausted cannot starve the others.
+        if stats.repos_attempted >= cfg.max_repos {
+            break;
+        }
         let Some(repo) = repos.get(name) else { continue };
         if repo.archived {
             continue;
@@ -457,6 +474,9 @@ async fn fix_repo(gh: &GitHub, state: &mut State, repo: &Repo, groups: Vec<Group
             Err(e) => tracing::warn!("auto-merge {name}#{number}: {e:#}"),
         }
     }
+    if !cfg.reviewers.is_empty() {
+        request_review(gh, name, number, &cfg.reviewers).await;
+    }
     let pr_ref = PrRef { number, url: pr["html_url"].as_str().unwrap_or_default().to_string(), auto_merge: auto };
     for (key, file) in &fixed {
         for t in state.group_mut(key) {
@@ -467,13 +487,13 @@ async fn fix_repo(gh: &GitHub, state: &mut State, repo: &Repo, groups: Vec<Group
             }
         }
     }
-    let (title, body) = pr_text(state, name, number, auto);
+    let (title, body) = pr_text(state, name, number, auto, cfg);
     gh.patch(&format!("/repos/{name}/pulls/{number}"), &json!({"title": title, "body": body})).await?;
     Ok(())
 }
 
 /// PR title/body listing everything the PR currently fixes.
-fn pr_text(state: &State, repo: &str, number: u64, auto: bool) -> (String, String) {
+fn pr_text(state: &State, repo: &str, number: u64, auto: bool, cfg: &FixCfg) -> (String, String) {
     let mut rows: BTreeMap<String, (String, String, String, usize, Option<u64>)> = BTreeMap::new();
     for t in state.findings.values() {
         if t.finding.repo != repo || t.status != Status::FixProposed || t.pr.as_ref().map(|p| p.number) != Some(number) {
@@ -501,14 +521,38 @@ fn pr_text(state: &State, repo: &str, number: u64, auto: bool) -> (String, Strin
             let _ = writeln!(body, "Closes #{n}");
         }
     }
+    if !cfg.reviewers.is_empty() {
+        let who: Vec<String> = cfg.reviewers.iter().map(|r| format!("@{r}")).collect();
+        let _ = write!(body, "\n**Review requested:** {}.", who.join(", "));
+    }
     body.push_str(if auto {
         "\nAuto-merge is enabled: this PR merges once the required checks pass."
-    } else {
+    } else if cfg.auto_merge {
         "\nvuln-sentinel merges this PR once all CI checks pass. If the repository has no CI, it waits for a manual merge."
+    } else {
+        "\nThis PR waits for your review and manual merge. After it is merged, vuln-sentinel's verify step re-scans the default branch and closes the issues it resolves."
     });
     body.push_str(" Lockfiles were regenerated with each ecosystem's own tool, with install scripts disabled.\n");
     let n = rows.len();
     (format!("fix(security): upgrade {n} vulnerable dependenc{}", if n == 1 { "y" } else { "ies" }), body)
+}
+
+/// Ask `reviewers` to review the PR; anyone GitHub refuses (the PR author cannot
+/// review their own PR) is assigned instead so the PR still lands in their queue.
+async fn request_review(gh: &GitHub, repo: &str, number: u64, reviewers: &[String]) {
+    let mut assign = Vec::new();
+    for r in reviewers {
+        let req = gh.post(&format!("/repos/{repo}/pulls/{number}/requested_reviewers"), &json!({"reviewers": [r]})).await;
+        if let Err(e) = req {
+            tracing::debug!("{repo}#{number}: review request for {r} refused ({e:#}); assigning instead");
+            assign.push(r.clone());
+        }
+    }
+    if !assign.is_empty() {
+        if let Err(e) = gh.post(&format!("/repos/{repo}/issues/{number}/assignees"), &json!({"assignees": assign})).await {
+            tracing::warn!("{repo}#{number}: could not request review or assign {assign:?}: {e:#}");
+        }
+    }
 }
 
 /// For open fix PRs: merge when CI is green (repos without required checks),
@@ -619,6 +663,33 @@ mod tests {
         assert_eq!(v["dependencies"]["undici"], "^6.29.1");
         assert_eq!(v["pnpm"]["overrides"]["minimist"], "^1.2.8");
         assert!(std::fs::read_to_string(&p).unwrap().starts_with("{\n  \"name\""));
+    }
+
+    fn tracked(repo: &str, status: Status, fix_attempts: u32) -> Tracked {
+        let v: Value = json!({
+            "finding": {"repo": repo, "file": "go.sum", "ecosystem": "Go", "package": "p", "version": "1.0.0",
+                "vuln_id": "X", "aliases": [], "summary": "", "severity": null, "fixed": "1.0.1", "new_today": false},
+            "day": "2026-11-02", "status": "open", "first_seen": "2026-11-02T00:00:00Z", "last_seen": "2026-11-02T00:00:00Z",
+            "resolved_at": null, "issue": null, "pr": null, "fix_attempts": 0, "note": null
+        });
+        let mut t: Tracked = serde_json::from_value(v).unwrap();
+        t.status = status;
+        t.fix_attempts = fix_attempts;
+        t
+    }
+
+    #[test]
+    fn repo_order_gives_untried_repos_a_turn() {
+        // Uppercase owners sort before lowercase ones; exhausted repos must not hide the rest.
+        let items = [
+            tracked("Alpha/a", Status::Open, 3),
+            tracked("Beta/b", Status::Open, 1),
+            tracked("dennis/aiot", Status::Open, 0),
+            tracked("dennis/aiot", Status::Open, 3),
+            tracked("zeta/z", Status::FixProposed, 0),
+        ];
+        let refs: Vec<&Tracked> = items.iter().collect();
+        assert_eq!(repo_order(&refs), vec!["dennis/aiot", "Beta/b", "Alpha/a"]);
     }
 
     #[test]
