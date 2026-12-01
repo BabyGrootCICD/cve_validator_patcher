@@ -305,7 +305,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -316,8 +316,12 @@
         "body_hash": 18177238838717402167,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 16,
+        "url": "https://github.com/BabyGrootCICD/Di-taxis/pull/16",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/Di-taxis:package-lock.json:npm:diff:GHSA-73rr-hh4g-fpgx": {
@@ -2489,7 +2493,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -2500,8 +2504,12 @@
         "body_hash": 18096067975176265979,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 26,
+        "url": "https://github.com/BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery/pull/26",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:esbuild:GHSA-67mh-4wv8-2f99": {
@@ -10302,7 +10310,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-9f3f-wv7r-qc8r": {
@@ -10335,7 +10343,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-wg4g-wm44-ch5j": {
@@ -10368,7 +10376,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GO-2026-6165": {
@@ -10401,7 +10409,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/stun:GHSA-34rh-wp3j-6cxc": {
@@ -13506,7 +13514,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -13517,8 +13525,12 @@
         "body_hash": 16978083574782240674,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:electron:GHSA-2p8c-gr87-2676": {
@@ -33514,7 +33526,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/AM-software-relay-analyzor:Cargo.lock:crates.io:libsqlite3-sys:RUSTSEC-2026-0459": {
       "finding": {
@@ -33548,8 +33560,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 0.39.0 failed in `Cargo.lock`: cargo update -p libsqlite3-sys@0.30.1 --precise 0.39.0: led to select a version for the requirement `libsqlite3-sys = \"^0.30.1\"`\ncandidate versions found which didn't match: 0.39.0\nlocation searched: crates.io index\nrequired by package `rusqlite v0.32.1`\n    ... which satisfies dependency `rusqlite = \"^0.32\"` (locked to 0.32.1) of package `relay-core v0.1.0 (/home/runner/work/_temp/vuln-sentinel/J"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:analysis/Cargo.lock:crates.io:block-buffer:GHSA-qwgh-2vcv-g2f7": {
       "finding": {
@@ -44173,7 +44185,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:decode-uri-component:GHSA-qr28-fpjm-wq7f": {
@@ -53549,7 +53561,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/HOMELAB:frontend/package-lock.json:npm:minimatch:GHSA-g3hv-75wg-m249": {
@@ -67473,7 +67485,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:glob:GHSA-3g3m-2fjr-6pw4": {
@@ -67505,7 +67517,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 14.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:glob:GHSA-qxr8-q827-836c": {
@@ -67537,7 +67549,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": null
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:happy-dom:GHSA-5fpq-26gf-qwcr": {
@@ -69302,8 +69314,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:deepmerge:GHSA-gcqx-w48m-w2h4": {
       "finding": {
@@ -81721,7 +81733,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -81732,8 +81744,12 @@
         "body_hash": 14908466615125431605,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/mitake-dev-progress/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/mitake-dev-progress:package-lock.json:npm:glob:GHSA-3g3m-2fjr-6pw4": {
@@ -84951,7 +84967,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -84962,8 +84978,12 @@
         "body_hash": 10399467755465622543,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:defu:GHSA-737v-mqg7-c878": {
@@ -89283,7 +89303,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -89294,8 +89314,12 @@
         "body_hash": 16151170233097592056,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 29,
+        "url": "https://github.com/Jest-Test-Team/next-js-project/pull/29",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/next-js-project:stable-aqi-app/package-lock.json:npm:defu:GHSA-737v-mqg7-c878": {
@@ -93399,7 +93423,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -93410,8 +93434,12 @@
         "body_hash": 4980509279187268054,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/nuclear-safety-pathology-observatory/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/nuclear-safety-pathology-observatory:infra/pulumi/package-lock.json:npm:glob:GHSA-3g3m-2fjr-6pw4": {
@@ -95029,7 +95057,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -95040,8 +95068,12 @@
         "body_hash": 17690674026813497824,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 170,
+        "url": "https://github.com/Jest-Test-Team/redis-lab/pull/170",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/redis-lab:apps/frontend/package-lock.json:npm:deepmerge:GHSA-gcqx-w48m-w2h4": {
@@ -104301,7 +104333,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -104312,8 +104344,12 @@
         "body_hash": 17690674026813497824,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 170,
+        "url": "https://github.com/Jest-Test-Team/redis-lab/pull/170",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-js-master/package-lock.json:npm:deepmerge:GHSA-gcqx-w48m-w2h4": {
@@ -108487,8 +108523,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.0.6 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 7.1.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-01T17_04_41_964Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:cross-spawn:GHSA-ghv9-86vm-4v8m": {
       "finding": {
@@ -108519,8 +108555,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.1.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-01T17_04_41_964Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:debug:GHSA-9vvw-cc9w-f27h": {
       "finding": {
@@ -121471,7 +121507,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -121482,8 +121518,12 @@
         "body_hash": 3167575922451470334,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/remote-mcp-server/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/remote-mcp-server:package-lock.json:npm:defu:GHSA-737v-mqg7-c878": {
@@ -131616,7 +131656,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -131627,8 +131667,12 @@
         "body_hash": 4139191121753976296,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:apps/web/package-lock.json:npm:js-yaml:GHSA-2883-xcg3-v3hh": {
@@ -140050,7 +140094,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -140061,8 +140105,12 @@
         "body_hash": 13429593344735381571,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:flatted:GHSA-25h7-pfq9-p65f": {
@@ -146485,7 +146533,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -146496,8 +146544,12 @@
         "body_hash": 423413870752199847,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 26,
+        "url": "https://github.com/Twister5-com-tw-Dev-dep/CISSP-Mindset/pull/26",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Twister5-com-tw-Dev-dep/CISSP-Mindset:package-lock.json:npm:handlebars:GHSA-2qvq-rjwj-gvw9": {
@@ -152091,7 +152143,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -152102,8 +152154,12 @@
         "body_hash": 8221084588687064410,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 29,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear/pull/29",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:electron:GHSA-2p8c-gr87-2676": {
@@ -155037,7 +155093,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -155048,8 +155104,12 @@
         "body_hash": 10737138260490985460,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/chip_whisper_lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/chip_whisper_lab:package-lock.json:npm:esbuild:GHSA-67mh-4wv8-2f99": {
@@ -159621,7 +159681,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -159632,8 +159692,12 @@
         "body_hash": 12690581668664674231,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/mitake-eat/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/mitake-eat:package-lock.json:npm:glob:GHSA-3g3m-2fjr-6pw4": {
@@ -162693,7 +162757,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -162704,8 +162768,12 @@
         "body_hash": 9043961636814865186,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 36,
+        "url": "https://github.com/dennislee928/-next-mdx-DEMO/pull/36",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "dennislee928/-next-mdx-DEMO:next-mermaid-gantt/package-lock.json:npm:dompurify:GHSA-39q2-94rc-95cp": {
@@ -167818,7 +167886,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -167829,8 +167897,12 @@
         "body_hash": 10424233406310472056,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 39,
+        "url": "https://github.com/dennislee928/104_open_api/pull/39",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "dennislee928/104_open_api:104_front_end/package-lock.json:npm:flatted:GHSA-25h7-pfq9-p65f": {
@@ -170920,7 +170992,7 @@
         "new_today": true
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T16:57:26.752929862Z",
       "last_seen": "2026-12-01T16:57:26.752929862Z",
       "resolved_at": null,
@@ -170931,8 +171003,12 @@
         "body_hash": 7279130461362913714,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 40,
+        "url": "https://github.com/dennislee928/1st_mac_app/pull/40",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "dennislee928/1st_mac_app:bde-bind-next-app/package-lock.json:npm:defu:GHSA-737v-mqg7-c878": {
