@@ -10238,8 +10238,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-9f3f-wv7r-qc8r": {
       "finding": {
@@ -10271,8 +10271,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v3.1.4 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.4: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GHSA-wg4g-wm44-ch5j": {
       "finding": {
@@ -10304,8 +10304,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v3.1.4 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.4: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/dtls/v3:GO-2026-6165": {
       "finding": {
@@ -10337,8 +10337,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to v3.1.4 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.4: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to v3.1.13 failed in `apps/sfu-server/go.mod`: go get github.com/pion/dtls/v3@v3.1.13: go: github.com/pion/datachannel@v1.0.12: reading github.com/pion/datachannel/go.mod at revision v1.0.12: unknown revision v1.0.12\n"
     },
     "BabyGrootCICD/PulseGrid-AegisLink:apps/sfu-server/go.mod:Go:github.com/pion/stun:GHSA-34rh-wp3j-6cxc": {
       "finding": {
@@ -67245,7 +67245,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 14.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:glob:GHSA-qxr8-q827-836c": {
@@ -67277,7 +67277,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:happy-dom:GHSA-5fpq-26gf-qwcr": {
@@ -82109,7 +82109,7 @@
         "new_today": false
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T03:02:09.611865463Z",
       "last_seen": "2026-12-01T03:02:09.611865463Z",
       "resolved_at": null,
@@ -82120,8 +82120,12 @@
         "body_hash": 10210482172204187768,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/mitake-dev-progress/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/mitake-dev-progress:package-lock.json:npm:react-router:GHSA-2w69-qvjg-hvjx": {
@@ -82501,7 +82505,7 @@
         "new_today": false
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T03:02:09.611865463Z",
       "last_seen": "2026-12-01T03:02:09.611865463Z",
       "resolved_at": null,
@@ -82512,8 +82516,12 @@
         "body_hash": 10210482172204187768,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/mitake-dev-progress/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/mitake-dev-progress:package-lock.json:npm:react-router:GHSA-rxv8-25v2-qmq8": {
@@ -93039,7 +93047,7 @@
         "new_today": false
       },
       "day": "2026-12-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-01T03:02:09.611865463Z",
       "last_seen": "2026-12-01T03:02:09.611865463Z",
       "resolved_at": null,
@@ -93050,8 +93058,12 @@
         "body_hash": 16090286514651548490,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/nuclear-safety-pathology-observatory/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/nuclear-safety-pathology-observatory:infra/pulumi/package-lock.json:npm:http-cache-semantics:GHSA-ch52-4w7c-c8xp": {
