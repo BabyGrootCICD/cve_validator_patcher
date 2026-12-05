@@ -35065,7 +35065,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 0.10.0 failed in `analysis/Cargo.lock`: cargo update -p rsa@0.9.10 --precise 0.10.0: d which didn't match: 0.10.0\nlocation searched: crates.io index\nrequired by package `sqlx-mysql v0.7.4`\n    ... which satisfies dependency `sqlx-mysql = \"=0.7.4\"` (locked to 0.7.4) of package `sqlx v0.7.4`\n    ... which satisfies dependency `sqlx = \"^0.7\"` (locked to 0.7.4) of package `adm-analysis v0.1.0 (/home/runner/work/_temp/vuln-sentinel/Jest-Test"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:analysis/Cargo.lock:crates.io:rsa:RUSTSEC-2023-0071": {
@@ -35099,7 +35099,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 0.10.0 failed in `analysis/Cargo.lock`: cargo update -p rsa@0.9.10 --precise 0.10.0: d which didn't match: 0.10.0\nlocation searched: crates.io index\nrequired by package `sqlx-mysql v0.7.4`\n    ... which satisfies dependency `sqlx-mysql = \"=0.7.4\"` (locked to 0.7.4) of package `sqlx v0.7.4`\n    ... which satisfies dependency `sqlx = \"^0.7\"` (locked to 0.7.4) of package `adm-analysis v0.1.0 (/home/runner/work/_temp/vuln-sentinel/Jest-Test"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:analysis/Cargo.lock:crates.io:rustix:RUSTSEC-2026-0486": {
@@ -65920,7 +65920,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 0.10.0 failed in `Cargo.lock`: cargo update -p rsa@0.9.10 --precise 0.10.0: ckage `arti-client v0.48.0`\n    ... which satisfies dependency `arti-client = \"^0.48\"` (locked to 0.48.0) of package `snow-core v0.1.0 (/home/runner/work/_temp/vuln-sentinel/Jest-Test-Team__Snow-talk/crates/snow-core)`\n    ... which satisfies path dependency `snow-core` (locked to 0.1.0) of package `snow-cli v0.1.0 (/home/runner/work/_temp/vuln-sentinel"
     },
     "Jest-Test-Team/Snow-talk:Cargo.lock:crates.io:rsa:RUSTSEC-2023-0071": {
@@ -65954,7 +65954,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 0.10.0 failed in `Cargo.lock`: cargo update -p rsa@0.9.10 --precise 0.10.0: ckage `arti-client v0.48.0`\n    ... which satisfies dependency `arti-client = \"^0.48\"` (locked to 0.48.0) of package `snow-core v0.1.0 (/home/runner/work/_temp/vuln-sentinel/Jest-Test-Team__Snow-talk/crates/snow-core)`\n    ... which satisfies path dependency `snow-core` (locked to 0.1.0) of package `snow-cli v0.1.0 (/home/runner/work/_temp/vuln-sentinel"
     },
     "Jest-Test-Team/Snow-talk:Cargo.lock:crates.io:url:RUSTSEC-2026-0592": {
@@ -68120,7 +68120,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 0.10.0 failed in `analyzers/rust/Cargo.lock`: cargo update -p rsa@0.9.10 --precise 0.10.0: es.io index\nerror: failed to select a version for the requirement `rsa = \"^0.9.10\"`\ncandidate versions found which didn't match: 0.10.0\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentinel/Je"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:rsa:RUSTSEC-2023-0071": {
@@ -68154,7 +68154,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 0.10.0 failed in `analyzers/rust/Cargo.lock`: cargo update -p rsa@0.9.10 --precise 0.10.0: es.io index\nerror: failed to select a version for the requirement `rsa = \"^0.9.10\"`\ncandidate versions found which didn't match: 0.10.0\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentinel/Je"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:rustix:RUSTSEC-2026-0486": {
@@ -68223,8 +68223,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0222": {
       "finding": {
@@ -68256,8 +68256,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0269": {
       "finding": {
@@ -68289,8 +68289,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0316": {
       "finding": {
@@ -68322,8 +68322,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0327": {
       "finding": {
@@ -68355,8 +68355,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0359": {
       "finding": {
@@ -68388,8 +68388,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0362": {
       "finding": {
@@ -68421,8 +68421,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0363": {
       "finding": {
@@ -68454,8 +68454,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0379": {
       "finding": {
@@ -68487,8 +68487,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0424": {
       "finding": {
@@ -68520,8 +68520,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0566": {
       "finding": {
@@ -68553,8 +68553,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0567": {
       "finding": {
@@ -68586,8 +68586,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0569": {
       "finding": {
@@ -68619,8 +68619,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0571": {
       "finding": {
@@ -68652,8 +68652,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 48.0.9 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.9:  index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.9\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-sentin"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0573": {
       "finding": {
@@ -68716,8 +68716,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0634": {
       "finding": {
@@ -68748,8 +68748,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0637": {
       "finding": {
@@ -68780,8 +68780,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0638": {
       "finding": {
@@ -68812,8 +68812,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0639": {
       "finding": {
@@ -68844,8 +68844,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0640": {
       "finding": {
@@ -68876,8 +68876,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0642": {
       "finding": {
@@ -68908,8 +68908,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0646": {
       "finding": {
@@ -68940,8 +68940,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:RUSTSEC-2026-0648": {
       "finding": {
@@ -68972,8 +68972,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 48.0.11 failed in `analyzers/rust/Cargo.lock`: cargo update -p wasmtime@45.0.3 --precise 48.0.11: index\nerror: failed to select a version for the requirement `wasmtime = \"^45.0.3\"`\ncandidate versions found which didn't match: 48.0.11\nlocation searched: crates.io index\nrequired by package `yara-x v1.21.0`\n    ... which satisfies dependency `yara-x = \"^1.21.0\"` (locked to 1.21.0) of package `jest-ext-rs v0.1.0 (/home/runner/work/_temp/vuln-senti"
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:zip:GHSA-8hxf-qr8p-62x4": {
       "finding": {
@@ -136171,7 +136171,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 0.10.0 failed in `services/review-api/Cargo.lock`: cargo update -p rsa@0.9.10 --precise 0.10.0:  found which didn't match: 0.10.0\nlocation searched: crates.io index\nrequired by package `sqlx-mysql v0.8.6`\n    ... which satisfies dependency `sqlx-mysql = \"=0.8.6\"` (locked to 0.8.6) of package `sqlx v0.8.6`\n    ... which satisfies dependency `sqlx = \"^0.8\"` (locked to 0.8.6) of package `review-api v0.1.0 (/home/runner/work/_temp/vuln-sentinel/Jest-T"
     },
     "Jest-Test-Team/software-poe:services/review-api/Cargo.lock:crates.io:rsa:RUSTSEC-2023-0071": {
@@ -136205,7 +136205,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 0.10.0 failed in `services/review-api/Cargo.lock`: cargo update -p rsa@0.9.10 --precise 0.10.0:  found which didn't match: 0.10.0\nlocation searched: crates.io index\nrequired by package `sqlx-mysql v0.8.6`\n    ... which satisfies dependency `sqlx-mysql = \"=0.8.6\"` (locked to 0.8.6) of package `sqlx v0.8.6`\n    ... which satisfies dependency `sqlx = \"^0.8\"` (locked to 0.8.6) of package `review-api v0.1.0 (/home/runner/work/_temp/vuln-sentinel/Jest-T"
     },
     "Jest-Test-Team/software-poe:services/review-api/Cargo.lock:crates.io:rustls-webpki:RUSTSEC-2026-0382": {
