@@ -5579,7 +5579,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -5590,8 +5590,12 @@
         "body_hash": 2671003623490112657,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 26,
+        "url": "https://github.com/BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery/pull/26",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/src-tauri/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -13571,7 +13575,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -13582,8 +13586,12 @@
         "body_hash": 7996450800424152244,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 31,
+        "url": "https://github.com/BabyGrootCICD/cve_validator_patcher/pull/31",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/cve_validator_patcher:Cargo.lock:crates.io:url:RUSTSEC-2026-0592": {
@@ -31393,7 +31401,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/rust/audit-integrity-service/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -32479,7 +32487,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/rust/document-proof-service/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -32603,7 +32611,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -32614,8 +32622,12 @@
         "body_hash": 14337420746461920754,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 2,
+        "url": "https://github.com/BabyGrootCICD/offensive-security-lab/pull/2",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/vicious_llm_provider:Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0649": {
@@ -32633,7 +32645,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -32644,8 +32656,12 @@
         "body_hash": 1061890948041769487,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/BabyGrootCICD/vicious_llm_provider/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/02-digital-rebound:src/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
@@ -35116,7 +35132,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -35127,8 +35143,12 @@
         "body_hash": 3407349597261715117,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/AM-software-relay-analyzor/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:analysis/Cargo.lock:crates.io:block-buffer:GHSA-qwgh-2vcv-g2f7": {
@@ -36215,7 +36235,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -36226,8 +36246,12 @@
         "body_hash": 15706735717373877775,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:analysis/Cargo.lock:crates.io:sqlx:GHSA-xmrp-424f-vfpx": {
@@ -36483,7 +36507,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -36494,8 +36518,12 @@
         "body_hash": 15706735717373877775,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 44,
+        "url": "https://github.com/Jest-Test-Team/Agentic-Defense-Matrix-ADM/pull/44",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:daemon_watchdog/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -41303,7 +41331,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -41314,8 +41342,12 @@
         "body_hash": 12285519747393966258,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/DAW-Plugin-MCP/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/DAW-Plugin-MCP:Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -55705,7 +55737,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/HOMELAB:Cargo.lock:crates.io:url:RUSTSEC-2026-0592": {
@@ -63718,8 +63750,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `house-edge-sniper/rust-sniper/Cargo.lock`: cargo update -p serde_json@1.0.149 --precise 1.0.157: error: package ID specification `serde_json@1.0.149` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.154\n"
     },
     "Jest-Test-Team/On-chain-Casino-Arb-Bot-:house-edge-sniper/rust-sniper/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
       "finding": {
@@ -65152,7 +65184,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -65163,8 +65195,12 @@
         "body_hash": 4098991561474848292,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/Jest-Test-Team/SDR/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/SDR:Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -66794,7 +66830,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Snow-talk:Cargo.lock:crates.io:url:RUSTSEC-2026-0592": {
@@ -66916,7 +66952,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Snow-talk:server/Cargo.lock:crates.io:url:RUSTSEC-2026-0592": {
@@ -69090,7 +69126,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:GHSA-mghf-wjfp-p5xm": {
@@ -100730,7 +100766,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -100741,8 +100777,12 @@
         "body_hash": 12104929536771358710,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 180,
+        "url": "https://github.com/Jest-Test-Team/redis-lab/pull/180",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/redis-lab:apps/engine/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -106777,7 +106817,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -106788,8 +106828,12 @@
         "body_hash": 12104929536771358710,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 180,
+        "url": "https://github.com/Jest-Test-Team/redis-lab/pull/180",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/redis-lab:apps/identity/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -133605,7 +133649,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -133616,8 +133660,12 @@
         "body_hash": 1735547713667672759,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 21,
+        "url": "https://github.com/Jest-Test-Team/rp_app/pull/21",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/rp_app:Cargo.lock:crates.io:url:RUSTSEC-2026-0592": {
@@ -138093,7 +138141,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -138104,8 +138152,12 @@
         "body_hash": 1152295394561897793,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 4,
+        "url": "https://github.com/Jest-Test-Team/software-poe/pull/4",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/software-poe:services/review-api/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -138441,7 +138493,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -138452,8 +138504,12 @@
         "body_hash": 12141898880927077468,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 18,
+        "url": "https://github.com/Jest-Test-Team/those_forgotten/pull/18",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/those_forgotten:Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -159078,7 +159134,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -159089,8 +159145,12 @@
         "body_hash": 3976966337322668708,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/ESP32_atk_def_proxy_logger/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/ESP32_atk_def_proxy_logger:ui/package-lock.json:npm:esbuild:GHSA-67mh-4wv8-2f99": {
@@ -159502,7 +159562,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -159513,8 +159573,12 @@
         "body_hash": 9889030298084089587,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 4,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/SCP-2317/pull/4",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/SCP-2317:platform/windows-addin/Cargo.lock:crates.io:url:RUSTSEC-2026-0592": {
@@ -169598,7 +169662,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -169609,8 +169673,12 @@
         "body_hash": 1727288480896107658,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 26,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/local-connection-gui-inspector/pull/26",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/local-connection-gui-inspector:src-tauri/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -172026,7 +172094,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -172037,8 +172105,12 @@
         "body_hash": 604795805074150478,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 4,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/offensive-petest-lab/pull/4",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/offensive-petest-lab:tools/labkit/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0649": {
@@ -172056,7 +172128,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -172067,8 +172139,12 @@
         "body_hash": 604795805074150478,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 4,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/offensive-petest-lab/pull/4",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/offensive-petest-lab:vuln-app/Cargo.lock:crates.io:libsqlite3-sys:RUSTSEC-2026-0459": {
@@ -172121,7 +172197,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -172132,8 +172208,12 @@
         "body_hash": 604795805074150478,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 4,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/offensive-petest-lab/pull/4",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/pbx_ivr:web/package-lock.json:npm:baseline-browser-mapping:GHSA-w5vr-8v7q-w6rv": {
@@ -173177,7 +173257,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -173188,8 +173268,12 @@
         "body_hash": 7983445623406406153,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 6,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/tls-certificate-validation-lab/pull/6",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "dennislee928/-next-mdx-DEMO:next-mermaid-gantt/package-lock.json:npm:@eslint/plugin-kit:GHSA-xffm-g5w8-qvg7": {
@@ -195707,7 +195791,7 @@
         "new_today": false
       },
       "day": "2026-12-07",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-07T09:31:10.015505046Z",
       "last_seen": "2026-12-07T09:31:10.015505046Z",
       "resolved_at": null,
@@ -195718,8 +195802,12 @@
         "body_hash": 15616838499176300359,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/dennislee928/3D_NETWORK_INFRA_TOPOLOGY/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "dennislee928/3D_NETWORK_INFRA_TOPOLOGY:backend/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
