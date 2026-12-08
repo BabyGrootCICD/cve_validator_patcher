@@ -4193,7 +4193,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-34x7-hfp2-rc4v": {
@@ -4261,7 +4261,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
@@ -4293,7 +4293,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-83g3-92jg-28cx": {
@@ -4433,7 +4433,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
@@ -4465,7 +4465,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-9ppj-qmqm-q256": {
@@ -4533,7 +4533,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-gvrf-jx37-rjv5": {
@@ -4565,7 +4565,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-gvwx-54wh-qm9j": {
@@ -4633,7 +4633,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-mhqm-9wj8-w7r4": {
@@ -4665,7 +4665,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-mpg7-vg3p-wc3m": {
@@ -4697,7 +4697,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-qffp-2rhf-9h96": {
@@ -4765,7 +4765,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-r292-9mhp-454m": {
@@ -4941,7 +4941,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-xm6h-2993-3ch9": {
@@ -4973,7 +4973,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tinypool:GHSA-5gmw-xhrv-c9v3": {
@@ -5689,7 +5689,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `app/src-tauri/Cargo.lock`: cargo update -p serde_json@1.0.150 --precise 1.0.157: error: package ID specification `serde_json@1.0.150` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/src-tauri/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -5719,8 +5719,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `app/src-tauri/Cargo.lock`: cargo update -p serde_json@1.0.150 --precise 1.0.157: error: package ID specification `serde_json@1.0.150` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/src-tauri/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
       "finding": {
@@ -16974,7 +16974,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-34x7-hfp2-rc4v": {
@@ -17042,7 +17042,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
@@ -17074,7 +17074,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-83g3-92jg-28cx": {
@@ -17214,7 +17214,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
@@ -17246,7 +17246,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-9ppj-qmqm-q256": {
@@ -17314,7 +17314,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-gvrf-jx37-rjv5": {
@@ -17346,7 +17346,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-gvwx-54wh-qm9j": {
@@ -17414,7 +17414,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-mhqm-9wj8-w7r4": {
@@ -17446,7 +17446,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-mpg7-vg3p-wc3m": {
@@ -17478,7 +17478,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-qffp-2rhf-9h96": {
@@ -17546,7 +17546,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-r292-9mhp-454m": {
@@ -17722,7 +17722,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-xm6h-2993-3ch9": {
@@ -17754,7 +17754,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tmp:GHSA-ph9p-34f9-6g65": {
@@ -31589,7 +31589,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/rust/audit-integrity-service/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0650": {
@@ -31619,7 +31619,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/rust/audit-integrity-service/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -31649,7 +31649,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/rust/audit-integrity-service/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -32735,7 +32735,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/rust/document-proof-service/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0650": {
@@ -32765,7 +32765,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/rust/document-proof-service/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -32795,7 +32795,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/modern_hospital_information_system:services/rust/document-proof-service/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -32999,8 +32999,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: active toolchain `1.100.0-x86_64-unknown-linux-gnu` has been auto-installed\nwarn: this might cause rustup commands to take longer time to finish than expected\ninfo: you may opt out with `RUSTUP_AUTO_INSTALL=0` or `rustup set auto-install disable`\nerror: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are sim"
     },
     "BabyGrootCICD/vicious_llm_provider:Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
       "finding": {
@@ -33029,8 +33029,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: active toolchain `1.100.0-x86_64-unknown-linux-gnu` has been auto-installed\nwarn: this might cause rustup commands to take longer time to finish than expected\ninfo: you may opt out with `RUSTUP_AUTO_INSTALL=0` or `rustup set auto-install disable`\nerror: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are sim"
     },
     "Jest-Test-Team/02-digital-rebound:src/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
       "finding": {
@@ -35546,7 +35546,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/AM-software-relay-analyzor:Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -35576,8 +35576,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:analysis/Cargo.lock:crates.io:block-buffer:GHSA-qwgh-2vcv-g2f7": {
       "finding": {
@@ -36709,7 +36709,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `analysis/Cargo.lock`: cargo update -p serde_json@1.0.150 --precise 1.0.157: error: package ID specification `serde_json@1.0.150` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:analysis/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -36739,8 +36739,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `analysis/Cargo.lock`: cargo update -p serde_json@1.0.150 --precise 1.0.157: error: package ID specification `serde_json@1.0.150` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:analysis/Cargo.lock:crates.io:sqlx:GHSA-xmrp-424f-vfpx": {
       "finding": {
@@ -37041,7 +37041,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `daemon_watchdog/Cargo.lock`: cargo update -p serde_json@1.0.150 --precise 1.0.157: error: package ID specification `serde_json@1.0.150` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:daemon_watchdog/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -37071,8 +37071,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `daemon_watchdog/Cargo.lock`: cargo update -p serde_json@1.0.150 --precise 1.0.157: error: package ID specification `serde_json@1.0.150` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:daemon_watchdog/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
       "finding": {
@@ -41925,7 +41925,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.151 --precise 1.0.157: error: package ID specification `serde_json@1.0.151` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/DAW-Plugin-MCP:Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -41955,8 +41955,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.151 --precise 1.0.157: error: package ID specification `serde_json@1.0.151` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/DAW-Plugin-MCP:Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
       "finding": {
@@ -64388,7 +64388,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 1.0.157 failed in `house-edge-sniper/rust-sniper/Cargo.lock`: cargo update -p serde_json@1.0.149 --precise 1.0.157: error: package ID specification `serde_json@1.0.149` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.154\n"
     },
     "Jest-Test-Team/On-chain-Casino-Arb-Bot-:house-edge-sniper/rust-sniper/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0650": {
@@ -64418,7 +64418,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `house-edge-sniper/rust-sniper/Cargo.lock`: cargo update -p serde_json@1.0.149 --precise 1.0.157: error: package ID specification `serde_json@1.0.149` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.154\n"
     },
     "Jest-Test-Team/On-chain-Casino-Arb-Bot-:house-edge-sniper/rust-sniper/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -64448,8 +64448,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `house-edge-sniper/rust-sniper/Cargo.lock`: cargo update -p serde_json@1.0.149 --precise 1.0.157: error: package ID specification `serde_json@1.0.149` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.154\n"
     },
     "Jest-Test-Team/On-chain-Casino-Arb-Bot-:house-edge-sniper/rust-sniper/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
       "finding": {
@@ -65928,7 +65928,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.150 --precise 1.0.157: error: package ID specification `serde_json@1.0.150` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/SDR:Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -65958,8 +65958,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.150 --precise 1.0.157: error: package ID specification `serde_json@1.0.150` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/SDR:Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
       "finding": {
@@ -67588,7 +67588,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/Snow-talk:Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0650": {
@@ -67618,7 +67618,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/Snow-talk:Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -67648,8 +67648,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/Snow-talk:Cargo.lock:crates.io:url:RUSTSEC-2026-0592": {
       "finding": {
@@ -67770,7 +67770,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 1.0.157 failed in `server/Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/Snow-talk:server/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0650": {
@@ -67800,7 +67800,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `server/Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/Snow-talk:server/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -67830,8 +67830,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `server/Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/Snow-talk:server/Cargo.lock:crates.io:url:RUSTSEC-2026-0592": {
       "finding": {
@@ -70004,7 +70004,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": null
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0650": {
@@ -70034,7 +70034,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": null
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -70064,7 +70064,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/ide-extension:analyzers/rust/Cargo.lock:crates.io:wasmtime:GHSA-mghf-wjfp-p5xm": {
@@ -75781,7 +75781,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-343g-5v7x-x325": {
@@ -75813,7 +75813,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-34x7-hfp2-rc4v": {
@@ -75845,7 +75845,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-5qxq-cgm8-6j7r": {
@@ -75877,7 +75877,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-7c32-79xj-j3jp": {
@@ -75909,7 +75909,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-83g3-92jg-28cx": {
@@ -75941,7 +75941,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-8qq5-rm4j-mr97": {
@@ -75973,7 +75973,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-8x88-c5mf-7j5w": {
@@ -76005,7 +76005,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-9239-v992-p74f": {
@@ -76037,7 +76037,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-9hmx-4f52-v64x": {
@@ -76069,7 +76069,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-9ppj-qmqm-q256": {
@@ -76101,7 +76101,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-ffhw-4r4q-5cwv": {
@@ -76133,7 +76133,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-gvrf-jx37-rjv5": {
@@ -76165,7 +76165,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-gvwx-54wh-qm9j": {
@@ -76197,7 +76197,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-hqgx-p3r3-2cfg": {
@@ -76229,7 +76229,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-mhqm-9wj8-w7r4": {
@@ -76261,7 +76261,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-mpg7-vg3p-wc3m": {
@@ -76293,7 +76293,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-qffp-2rhf-9h96": {
@@ -76325,7 +76325,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-qv2w-fc3h-pm27": {
@@ -76357,7 +76357,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-r292-9mhp-454m": {
@@ -76389,7 +76389,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-r6q2-hw4h-h46w": {
@@ -76421,7 +76421,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-vmf3-w455-68vh": {
@@ -76453,7 +76453,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-w8wr-v893-vjvp": {
@@ -76485,7 +76485,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-wpwg-r92p-fjjh": {
@@ -76517,7 +76517,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-xm6h-2993-3ch9": {
@@ -76549,7 +76549,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:terser:GHSA-6jpm-p5cq-9q44": {
@@ -92404,7 +92404,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-34x7-hfp2-rc4v": {
@@ -92472,7 +92472,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
@@ -92504,7 +92504,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-83g3-92jg-28cx": {
@@ -92644,7 +92644,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
@@ -92676,7 +92676,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-9ppj-qmqm-q256": {
@@ -92744,7 +92744,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-gvrf-jx37-rjv5": {
@@ -92776,7 +92776,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-gvwx-54wh-qm9j": {
@@ -92844,7 +92844,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-mhqm-9wj8-w7r4": {
@@ -92876,7 +92876,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-mpg7-vg3p-wc3m": {
@@ -92908,7 +92908,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-p96f-8xj2-g85p": {
@@ -92940,7 +92940,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-ph3c-p786-j4rp": {
@@ -92972,7 +92972,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-qffp-2rhf-9h96": {
@@ -93040,7 +93040,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-r292-9mhp-454m": {
@@ -93216,7 +93216,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-xm6h-2993-3ch9": {
@@ -93248,7 +93248,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:undici:GHSA-2gqq-gqf2-x968": {
@@ -134761,8 +134761,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157:  active toolchain `1.99.0-x86_64-unknown-linux-gnu` has been auto-installed\nwarn: this might cause rustup commands to take longer time to finish than expected\ninfo: you may opt out with `RUSTUP_AUTO_INSTALL=0` or `rustup set auto-install disable`\nerror: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are sim"
     },
     "Jest-Test-Team/rp_app:Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
       "finding": {
@@ -134791,8 +134791,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157:  active toolchain `1.99.0-x86_64-unknown-linux-gnu` has been auto-installed\nwarn: this might cause rustup commands to take longer time to finish than expected\ninfo: you may opt out with `RUSTUP_AUTO_INSTALL=0` or `rustup set auto-install disable`\nerror: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are sim"
     },
     "Jest-Test-Team/rp_app:Cargo.lock:crates.io:url:RUSTSEC-2026-0592": {
       "finding": {
@@ -139313,7 +139313,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `services/review-api/Cargo.lock`: cargo update -p serde_json@1.0.150 --precise 1.0.157: error: package ID specification `serde_json@1.0.150` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/software-poe:services/review-api/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -139343,8 +139343,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `services/review-api/Cargo.lock`: cargo update -p serde_json@1.0.150 --precise 1.0.157: error: package ID specification `serde_json@1.0.150` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/software-poe:services/review-api/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
       "finding": {
@@ -139725,7 +139725,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.149 --precise 1.0.157: error: package ID specification `serde_json@1.0.149` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/those_forgotten:Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -139755,8 +139755,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.149 --precise 1.0.157: error: package ID specification `serde_json@1.0.149` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "Jest-Test-Team/those_forgotten:Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
       "finding": {
@@ -151331,7 +151331,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-34x7-hfp2-rc4v": {
@@ -151399,7 +151399,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
@@ -151431,7 +151431,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-83g3-92jg-28cx": {
@@ -151571,7 +151571,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
@@ -151603,7 +151603,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-9ppj-qmqm-q256": {
@@ -151671,7 +151671,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-gvrf-jx37-rjv5": {
@@ -151703,7 +151703,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-gvwx-54wh-qm9j": {
@@ -151771,7 +151771,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-mhqm-9wj8-w7r4": {
@@ -151803,7 +151803,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-mpg7-vg3p-wc3m": {
@@ -151835,7 +151835,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-p96f-8xj2-g85p": {
@@ -151867,7 +151867,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-ph3c-p786-j4rp": {
@@ -151899,7 +151899,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-qffp-2rhf-9h96": {
@@ -151967,7 +151967,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-r292-9mhp-454m": {
@@ -152143,7 +152143,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-xm6h-2993-3ch9": {
@@ -152175,7 +152175,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:services/llm-reporter/requirements.txt:PyPI:gradio:GHSA-26jh-r8g2-6fpr": {
@@ -160490,7 +160490,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `firmware/Cargo.lock`: cargo update -p serde_json@1.0.151 --precise 1.0.157: error: package ID specification `serde_json@1.0.151` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "cyber-security-dev-dep-mitake-com-tw/ESP32_atk_def_proxy_logger:firmware/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -160520,8 +160520,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `firmware/Cargo.lock`: cargo update -p serde_json@1.0.151 --precise 1.0.157: error: package ID specification `serde_json@1.0.151` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "cyber-security-dev-dep-mitake-com-tw/ESP32_atk_def_proxy_logger:ui/package-lock.json:npm:esbuild:GHSA-67mh-4wv8-2f99": {
       "finding": {
@@ -164288,7 +164288,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 8,
+      "fix_attempts": 9,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-343g-5v7x-x325": {
@@ -164320,7 +164320,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-3wwj-8j6r-q339": {
@@ -164352,7 +164352,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-4pf9-5fpx-xmr6": {
@@ -164384,7 +164384,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-5qxq-cgm8-6j7r": {
@@ -164416,7 +164416,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-6wwr-g865-f46r": {
@@ -164448,7 +164448,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-72fp-85cc-g945": {
@@ -164480,7 +164480,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
@@ -164512,7 +164512,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-9239-v992-p74f": {
@@ -164544,7 +164544,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-98v3-7xjr-fg83": {
@@ -164576,7 +164576,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
@@ -164608,7 +164608,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-ffhw-4r4q-5cwv": {
@@ -164640,7 +164640,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-gvrf-jx37-rjv5": {
@@ -164672,7 +164672,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-hqgx-p3r3-2cfg": {
@@ -164704,7 +164704,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-jmj2-9c5q-vw73": {
@@ -164736,7 +164736,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-mhqm-9wj8-w7r4": {
@@ -164768,7 +164768,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-mpg7-vg3p-wc3m": {
@@ -164800,7 +164800,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-p96f-8xj2-g85p": {
@@ -164832,7 +164832,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-ph3c-p786-j4rp": {
@@ -164864,7 +164864,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-qv2w-fc3h-pm27": {
@@ -164896,7 +164896,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-rgjp-p5j7-w36x": {
@@ -164928,7 +164928,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-wpwg-r92p-fjjh": {
@@ -164960,7 +164960,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-xm6h-2993-3ch9": {
@@ -164992,7 +164992,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tinypool:GHSA-5gmw-xhrv-c9v3": {
@@ -186445,7 +186445,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `bde-bind-next-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "dennislee928/1st_mac_app:bde-bind-next-app/package-lock.json:npm:tar:GHSA-34x7-hfp2-rc4v": {
@@ -186513,7 +186513,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `bde-bind-next-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "dennislee928/1st_mac_app:bde-bind-next-app/package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
@@ -186689,7 +186689,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 8.0.2 failed in `bde-bind-next-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "dennislee928/1st_mac_app:bde-bind-next-app/package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
@@ -194313,7 +194313,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `frontpage2/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "dennislee928/2024_portfolio:frontpage2/package-lock.json:npm:tar:GHSA-3wwj-8j6r-q339": {
@@ -194417,7 +194417,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.0.2 failed in `frontpage2/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "dennislee928/2024_portfolio:frontpage2/package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
@@ -194557,7 +194557,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 8.0.2 failed in `frontpage2/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "dennislee928/2024_portfolio:frontpage2/package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
@@ -197399,7 +197399,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.0.157 failed in `backend/Cargo.lock`: cargo update -p serde_json@1.0.149 --precise 1.0.157: error: package ID specification `serde_json@1.0.149` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "dennislee928/3D_NETWORK_INFRA_TOPOLOGY:backend/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0659": {
@@ -197429,8 +197429,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `backend/Cargo.lock`: cargo update -p serde_json@1.0.149 --precise 1.0.157: error: package ID specification `serde_json@1.0.149` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "dennislee928/3D_NETWORK_INFRA_TOPOLOGY:backend/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
       "finding": {
@@ -198821,8 +198821,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "dennislee928/AgentForge-Guard:fuzz/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0649": {
       "finding": {
@@ -198919,8 +198919,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `fuzz/Cargo.lock`: cargo update -p serde_json@1.0.154 --precise 1.0.157: error: package ID specification `serde_json@1.0.154` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "dennislee928/AgentForge-Guard:packages/n8n-nodes-agentforge-guard/package-lock.json:npm:cross-spawn:GHSA-ghv9-86vm-4v8m": {
       "finding": {
@@ -199916,8 +199916,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `services/aegis/Cargo.lock`: cargo update -p serde_json@1.0.149 --precise 1.0.157: error: package ID specification `serde_json@1.0.149` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "dennislee928/AscendOS:services/aegis/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
       "finding": {
@@ -202436,8 +202436,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.0.157 failed in `services/orator/Cargo.lock`: cargo update -p serde_json@1.0.149 --precise 1.0.157: error: package ID specification `serde_json@1.0.149` did not match any packages\nhelp: there are similar package ID specifications:\n\n  serde_json@1.0.157\n"
     },
     "dennislee928/AscendOS:services/orator/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
       "finding": {
