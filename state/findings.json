@@ -682360,6 +682360,62 @@
       "tracker_issue": 34,
       "archived": false,
       "archived_at": null
+    },
+    "2026-12-11": {
+      "advisories": 756,
+      "feeds": [
+        {
+          "source": "CVE (NVD)",
+          "status": "error",
+          "message": "HTTP status server error (524 <none>) for url (https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate=2026-12-10T15:59:34.652&pubEndDate=2026-12-11T15:59:34.652&resultsPerPage=2000&startIndex=0)"
+        },
+        {
+          "source": "OSV",
+          "status": "ok",
+          "count": 52
+        },
+        {
+          "source": "ENISA EUVD",
+          "status": "ok",
+          "count": 422
+        },
+        {
+          "source": "GitHub Advisory Database",
+          "status": "ok",
+          "count": 543
+        },
+        {
+          "source": "OpenSSF Malicious Packages",
+          "status": "ok",
+          "count": 61
+        },
+        {
+          "source": "Vulners",
+          "status": "skipped",
+          "reason": "VULNERS_API_KEY not set"
+        },
+        {
+          "source": "AttackerKB",
+          "status": "skipped",
+          "reason": "ATTACKERKB_API_KEY not set"
+        },
+        {
+          "source": "Sploitus",
+          "status": "ok",
+          "count": 154
+        },
+        {
+          "source": "OWASP Top 10 (CWE mapping)",
+          "status": "ok",
+          "count": 503
+        }
+      ],
+      "repos_scanned": 0,
+      "dependencies": 0,
+      "scan_errors": 0,
+      "tracker_issue": null,
+      "archived": false,
+      "archived_at": null
     }
   }
 }
