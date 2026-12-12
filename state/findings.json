@@ -147910,7 +147910,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T15:17:42.446009142Z",
       "last_seen": "2026-12-12T15:17:42.446009142Z",
       "resolved_at": null,
@@ -147921,8 +147921,12 @@
         "body_hash": 14931401683095629818,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/web3.0-sec:go/invest-eval/anthropic/go.mod:Go:go.opentelemetry.io/otel:GO-2026-6975": {
@@ -147943,7 +147947,7 @@
         "new_today": false
       },
       "day": "2026-12-12",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-12T01:53:29.615553382Z",
       "last_seen": "2026-12-12T15:17:42.446009142Z",
       "resolved_at": null,
@@ -147954,9 +147958,13 @@
         "body_hash": 14931401683095629818,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 1,
-      "note": "Automatic upgrade to v1.47.0 failed in `go/invest-eval/anthropic/go.mod`: go get go.opentelemetry.io/otel@v1.47.0: go: github.com/Jest-Test-Team/web3.0-sec/go/invest-eval@v0.1.0: reading github.com/Jest-Test-Team/web3.0-sec/go/invest-eval/go.mod at revision go/invest-eval/v0.1.0: unknown revision go/invest-eval/v0.1.0\n"
+      "pr": {
+        "number": 20,
+        "url": "https://github.com/Jest-Test-Team/web3.0-sec/pull/20",
+        "auto_merge": false
+      },
+      "fix_attempts": 2,
+      "note": null
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:ansi-regex:GHSA-93q8-gq69-wqmw": {
       "finding": {
@@ -148020,7 +148028,7 @@
       },
       "pr": null,
       "fix_attempts": 1,
-      "note": "Automatic upgrade to 8.1.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:css-what:GHSA-4x64-245j-54h4": {
       "finding": {
@@ -148052,7 +148060,7 @@
       },
       "pr": null,
       "fix_attempts": 1,
-      "note": "Automatic upgrade to 8.1.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:css-what:GHSA-9j36-46c5-8qff": {
       "finding": {
@@ -148084,7 +148092,7 @@
       },
       "pr": null,
       "fix_attempts": 1,
-      "note": "Automatic upgrade to 8.1.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:extend:GHSA-qrmc-fj45-qfc2": {
       "finding": {
@@ -148690,8 +148698,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
-      "note": "Automatic upgrade to 4.6.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 2,
+      "note": "Automatic upgrade to 4.6.6 failed in `pnpm-lock.yaml`: expected `,` or `}` at line 28 column 7"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:backend/go.mod:Go:github.com/eclipse/paho.mqtt.golang:GHSA-32fw-gq77-f2f2": {
       "finding": {
