@@ -147922,8 +147922,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to v1.47.0 failed in `go/invest-eval/anthropic/go.mod`: go get go.opentelemetry.io/otel@v1.47.0: go: github.com/Jest-Test-Team/web3.0-sec/go/invest-eval@v0.1.0: reading github.com/Jest-Test-Team/web3.0-sec/go/invest-eval/go.mod at revision go/invest-eval/v0.1.0: unknown revision go/invest-eval/v0.1.0\n"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:ansi-regex:GHSA-93q8-gq69-wqmw": {
       "finding": {
@@ -147955,7 +147955,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:css-what:GHSA-2xp8-p559-r942": {
       "finding": {
@@ -147986,8 +147986,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:css-what:GHSA-4x64-245j-54h4": {
       "finding": {
@@ -148018,8 +148018,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:css-what:GHSA-9j36-46c5-8qff": {
       "finding": {
@@ -148050,8 +148050,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:extend:GHSA-qrmc-fj45-qfc2": {
       "finding": {
@@ -148083,7 +148083,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:flatted:GHSA-rf6f-7fwh-wjgh": {
       "finding": {
@@ -148115,7 +148115,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:glob:GHSA-3g3m-2fjr-6pw4": {
       "finding": {
@@ -148146,8 +148146,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 14.0.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:glob:GHSA-c6wh-w8c3-cv3g": {
       "finding": {
@@ -148178,8 +148178,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 14.0.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:json-schema:GHSA-896r-f27r-55mw": {
       "finding": {
@@ -148211,7 +148211,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:lodash.merge:GHSA-h726-x36v-rx45": {
       "finding": {
@@ -148241,7 +148241,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:lodash:GHSA-f23m-r3pf-42rh": {
       "finding": {
@@ -148304,8 +148304,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 11.0.8 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:minimatch:GHSA-g3hv-75wg-m249": {
       "finding": {
@@ -148336,8 +148336,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 11.0.8 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:nanoid:GHSA-2v37-7h3g-55p8": {
       "finding": {
@@ -148369,7 +148369,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:picomatch:GHSA-3v7f-55p6-f55p": {
       "finding": {
@@ -148401,7 +148401,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:picomatch:GHSA-c2c7-rcm5-vvqj": {
       "finding": {
@@ -148433,7 +148433,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:qs:GHSA-6pq8-jhm2-2vcw": {
       "finding": {
@@ -148464,8 +148464,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 6.16.1 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:stream-json:GHSA-528h-pc64-c93x": {
       "finding": {
@@ -148496,8 +148496,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 3.6.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:stream-json:GHSA-hqr4-qq8f-hg3x": {
       "finding": {
@@ -148528,8 +148528,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 3.6.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:stream-json:GHSA-mjw6-4jj6-33hc": {
       "finding": {
@@ -148560,8 +148560,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 3.6.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:tmp:GHSA-7c78-jf6q-g5cm": {
       "finding": {
@@ -148593,7 +148593,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:uuid:GHSA-w5hq-g745-h8pq": {
       "finding": {
@@ -148626,7 +148626,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/web3.0-sec:pnpm-lock.yaml:npm:zod:GHSA-mrhx-c7xc-m3w5": {
       "finding": {
@@ -148657,8 +148657,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 4.6.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:backend/go.mod:Go:github.com/eclipse/paho.mqtt.golang:GHSA-32fw-gq77-f2f2": {
       "finding": {
