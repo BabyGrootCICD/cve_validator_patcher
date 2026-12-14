@@ -68739,7 +68739,7 @@
         "new_today": false
       },
       "day": "2026-12-14",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-14T15:10:09.395297375Z",
       "last_seen": "2026-12-14T15:10:09.395297375Z",
       "resolved_at": null,
@@ -68750,8 +68750,12 @@
         "body_hash": 8433728509591843422,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 16,
+        "url": "https://github.com/Jest-Test-Team/Snow-talk/pull/16",
+        "auto_merge": true
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Snow-talk:Cargo.lock:crates.io:humantime:RUSTSEC-2026-0542": {
@@ -69113,7 +69117,7 @@
         "new_today": false
       },
       "day": "2026-12-14",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-14T15:10:09.395297375Z",
       "last_seen": "2026-12-14T15:10:09.395297375Z",
       "resolved_at": null,
@@ -69124,8 +69128,12 @@
         "body_hash": 8433728509591843422,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 16,
+        "url": "https://github.com/Jest-Test-Team/Snow-talk/pull/16",
+        "auto_merge": true
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Snow-talk:server/Cargo.lock:crates.io:serde_json:RUSTSEC-2026-0649": {
