@@ -1669,8 +1669,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 6.4.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Di-taxis:package-lock.json:npm:vite:GHSA-r825-w8mm-5pxw": {
       "finding": {
@@ -5353,8 +5353,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.3.8 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:vite:GHSA-r825-w8mm-5pxw": {
       "finding": {
@@ -54638,7 +54638,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:vite:GHSA-r825-w8mm-5pxw": {
@@ -71430,8 +71430,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 7.3.8 failed in `web/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/XDevice-infocard:web/package-lock.json:npm:vite:GHSA-r825-w8mm-5pxw": {
       "finding": {
@@ -79170,8 +79170,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 6.4.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:vite:GHSA-587h-7wmj-h5pm": {
       "finding": {
@@ -79202,8 +79202,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 6.4.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:vite:GHSA-698v-4r3x-3vcv": {
       "finding": {
@@ -79234,8 +79234,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 6.4.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:vite:GHSA-9jrq-w75r-8gcw": {
       "finding": {
@@ -79266,8 +79266,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 6.4.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:vite:GHSA-fx2h-pf6j-xcff": {
       "finding": {
@@ -79298,8 +79298,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 6.4.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:vite:GHSA-p4f5-76q4-ffq7": {
       "finding": {
@@ -79330,8 +79330,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 6.4.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:vite:GHSA-r825-w8mm-5pxw": {
       "finding": {
@@ -79362,8 +79362,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 6.4.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:vite:GHSA-rq7h-c2jc-7f22": {
       "finding": {
@@ -79394,8 +79394,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 6.4.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:vite:GHSA-v6wh-96g9-6wx3": {
       "finding": {
@@ -79426,8 +79426,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 6.4.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:vitest:GHSA-5xrq-8626-4rwp": {
       "finding": {
@@ -91604,8 +91604,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 6.4.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/mitake-dev-progress:package-lock.json:npm:vite:GHSA-p9ff-h696-f583": {
       "finding": {
@@ -164981,7 +164981,7 @@
         "new_today": false
       },
       "day": "2026-12-16",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-16T21:22:50.812341251Z",
       "last_seen": "2026-12-16T21:22:50.812341251Z",
       "resolved_at": null,
@@ -164992,8 +164992,12 @@
         "body_hash": 9205371817613304020,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 1,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/ESP32_atk_def_proxy_logger/pull/1",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/ESP32_atk_def_proxy_logger:ui/package-lock.json:npm:vite:GHSA-r825-w8mm-5pxw": {
@@ -165425,7 +165429,7 @@
         "new_today": false
       },
       "day": "2026-12-16",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-16T21:22:50.812341251Z",
       "last_seen": "2026-12-16T21:22:50.812341251Z",
       "resolved_at": null,
@@ -165436,8 +165440,12 @@
         "body_hash": 7184403349110498025,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/a-1-calculator/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/a-1-calculator:package-lock.json:npm:vite:GHSA-r825-w8mm-5pxw": {
@@ -169623,7 +169631,7 @@
         "new_today": false
       },
       "day": "2026-10-28",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-10-28T15:36:22.108084270Z",
       "last_seen": "2026-12-16T21:22:50.812341251Z",
       "resolved_at": null,
@@ -169634,9 +169642,13 @@
         "body_hash": 11544818889134344785,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 29,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear/pull/29",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:vite:GHSA-698v-4r3x-3vcv": {
       "finding": {
@@ -169655,7 +169667,7 @@
         "new_today": false
       },
       "day": "2026-10-28",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-10-28T15:36:22.108084270Z",
       "last_seen": "2026-12-16T21:22:50.812341251Z",
       "resolved_at": null,
@@ -169666,9 +169678,13 @@
         "body_hash": 11544818889134344785,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 29,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear/pull/29",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:vite:GHSA-9jrq-w75r-8gcw": {
       "finding": {
@@ -169687,7 +169703,7 @@
         "new_today": false
       },
       "day": "2026-10-28",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-10-28T15:36:22.108084270Z",
       "last_seen": "2026-12-16T21:22:50.812341251Z",
       "resolved_at": null,
@@ -169698,9 +169714,13 @@
         "body_hash": 11544818889134344785,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 29,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear/pull/29",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:vite:GHSA-p4f5-76q4-ffq7": {
       "finding": {
@@ -169719,7 +169739,7 @@
         "new_today": false
       },
       "day": "2026-12-16",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-16T21:22:50.812341251Z",
       "last_seen": "2026-12-16T21:22:50.812341251Z",
       "resolved_at": null,
@@ -169730,8 +169750,12 @@
         "body_hash": 11544818889134344785,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 29,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear/pull/29",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:vite:GHSA-r825-w8mm-5pxw": {
@@ -169751,7 +169775,7 @@
         "new_today": false
       },
       "day": "2026-10-28",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-10-28T15:36:22.108084270Z",
       "last_seen": "2026-12-16T21:22:50.812341251Z",
       "resolved_at": null,
@@ -169762,9 +169786,13 @@
         "body_hash": 11544818889134344785,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 29,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear/pull/29",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:vite:GHSA-rq7h-c2jc-7f22": {
       "finding": {
@@ -169783,7 +169811,7 @@
         "new_today": false
       },
       "day": "2026-10-28",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-10-28T15:36:22.108084270Z",
       "last_seen": "2026-12-16T21:22:50.812341251Z",
       "resolved_at": null,
@@ -169794,9 +169822,13 @@
         "body_hash": 11544818889134344785,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 6.4.4 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 29,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear/pull/29",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:vitest:GHSA-82fw-gwwq-j7x9": {
       "finding": {
@@ -172831,7 +172863,7 @@
         "new_today": false
       },
       "day": "2026-12-16",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-16T21:22:50.812341251Z",
       "last_seen": "2026-12-16T21:22:50.812341251Z",
       "resolved_at": null,
@@ -172842,8 +172874,12 @@
         "body_hash": 14405491095909378571,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/chip_whisper_lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/chip_whisper_lab:package-lock.json:npm:vite:GHSA-r825-w8mm-5pxw": {
@@ -175137,7 +175173,7 @@
         "new_today": false
       },
       "day": "2026-12-16",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-16T21:22:50.812341251Z",
       "last_seen": "2026-12-16T21:22:50.812341251Z",
       "resolved_at": null,
@@ -175148,8 +175184,12 @@
         "body_hash": 8863301585542555357,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 28,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/local-connection-gui-inspector/pull/28",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/local-connection-gui-inspector:pnpm-lock.yaml:npm:vite:GHSA-r825-w8mm-5pxw": {
@@ -200325,7 +200365,7 @@
         "new_today": false
       },
       "day": "2026-12-16",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-16T21:22:50.812341251Z",
       "last_seen": "2026-12-16T21:22:50.812341251Z",
       "resolved_at": null,
@@ -200336,8 +200376,12 @@
         "body_hash": 13258300359278904767,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 26,
+        "url": "https://github.com/dennislee928/2024_portfolio/pull/26",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "dennislee928/2024_portfolio:frontpage2/package-lock.json:npm:vite:GHSA-p9ff-h696-f583": {
