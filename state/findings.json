@@ -1349,7 +1349,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 2,
+      "fix_attempts": 3,
       "note": "Automatic upgrade to 7.8.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Di-taxis:package-lock.json:npm:source-map-js:GHSA-68fv-2mgg-jv7q": {
@@ -4153,7 +4153,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 2,
+      "fix_attempts": 3,
       "note": "Automatic upgrade to 7.8.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:source-map-js:GHSA-68fv-2mgg-jv7q": {
@@ -45743,7 +45743,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 2,
+      "fix_attempts": 3,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:contracts/package-lock.json:npm:serialize-javascript:GHSA-5c6j-r48x-rmvq": {
@@ -52661,7 +52661,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 2,
+      "fix_attempts": 3,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:sharp:GHSA-f88m-g3jw-g9cj": {
@@ -59636,7 +59636,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 2,
+      "fix_attempts": 3,
       "note": null
     },
     "Jest-Test-Team/HOMELAB:frontend/package-lock.json:npm:sharp:GHSA-f88m-g3jw-g9cj": {
@@ -73572,7 +73572,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 2,
+      "fix_attempts": 3,
       "note": null
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:serialize-javascript:GHSA-m5mm-p8h7-m29v": {
@@ -77377,7 +77377,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 2,
+      "fix_attempts": 3,
       "note": "Automatic upgrade to 7.8.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:semver:GHSA-rfgr-cjwv-66j6": {
@@ -77409,7 +77409,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 2,
+      "fix_attempts": 3,
       "note": "Automatic upgrade to 7.8.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:sharp:GHSA-f88m-g3jw-g9cj": {
@@ -99070,7 +99070,7 @@
         "new_today": true
       },
       "day": "2026-12-16",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-16T12:02:00.411256587Z",
       "last_seen": "2026-12-16T12:02:00.411256587Z",
       "resolved_at": null,
@@ -99081,8 +99081,12 @@
         "body_hash": 8580803887341274929,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 32,
+        "url": "https://github.com/Jest-Test-Team/next-js-project/pull/32",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/next-js-project:stable-aqi-app/package-lock.json:npm:sharp:GHSA-f88m-g3jw-g9cj": {
@@ -102872,7 +102876,7 @@
         "new_today": true
       },
       "day": "2026-12-16",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-16T12:02:00.411256587Z",
       "last_seen": "2026-12-16T12:02:00.411256587Z",
       "resolved_at": null,
@@ -102883,8 +102887,12 @@
         "body_hash": 12285300475168520569,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 23,
+        "url": "https://github.com/Jest-Test-Team/nuclear-safety-pathology-observatory/pull/23",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/nuclear-safety-pathology-observatory:infra/pulumi/package-lock.json:npm:tar:GHSA-25mm-r35j-6hgm": {
@@ -113218,8 +113226,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 2,
-      "note": "Automatic upgrade to 7.8.6 failed in `src/lab-contexteng-main/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-16T09_27_16_598Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 3,
+      "note": "Automatic upgrade to 7.8.6 failed in `src/lab-contexteng-main/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-16T12_09_33_180Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/lab-contexteng-main/package-lock.json:npm:sharp:GHSA-f88m-g3jw-g9cj": {
       "finding": {
@@ -124036,8 +124044,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 2,
-      "note": "Automatic upgrade to 7.8.6 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-16T09_27_17_484Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 3,
+      "note": "Automatic upgrade to 7.8.6 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-16T12_09_33_788Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:send:GHSA-m6fv-jmcg-4jfg": {
       "finding": {
@@ -161663,7 +161671,7 @@
         "new_today": true
       },
       "day": "2026-12-16",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-16T12:02:00.411256587Z",
       "last_seen": "2026-12-16T12:02:00.411256587Z",
       "resolved_at": null,
@@ -161674,8 +161682,12 @@
         "body_hash": 3441434085573573711,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 41,
+        "url": "https://github.com/Twister5-com-tw-Dev-dep/CISSP-Mindset/pull/41",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Twister5-com-tw-Dev-dep/CISSP-Mindset:package-lock.json:npm:ws:GHSA-37g9-w4hg-h9qr": {
@@ -178076,7 +178088,7 @@
         "new_today": true
       },
       "day": "2026-12-16",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-16T12:02:00.411256587Z",
       "last_seen": "2026-12-16T12:02:00.411256587Z",
       "resolved_at": null,
@@ -178087,8 +178099,12 @@
         "body_hash": 7722071322139999109,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 6,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/pbx_ivr/pull/6",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/pbx_ivr:web/package-lock.json:npm:source-map-js:GHSA-68fv-2mgg-jv7q": {
