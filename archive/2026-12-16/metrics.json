@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-16",
+  "archived_at": "2026-12-16T14:01:17.197105390Z",
+  "advisories_collected": 1582,
+  "advisories_by_source": {
+    "CVE (NVD)": 1171,
+    "ENISA EUVD": 1026,
+    "GitHub Advisory Database": 1071,
+    "OSV": 37,
+    "OWASP Top 10 (CWE mapping)": 1237,
+    "OpenSSF Malicious Packages": 232,
+    "Sploitus": 54
+  },
+  "sources_skipped_or_failed": [
+    "Vulners: skipped (VULNERS_API_KEY not set)",
+    "AttackerKB: skipped (ATTACKERKB_API_KEY not set)"
+  ],
+  "repos_scanned": 312,
+  "dependencies_checked": 85807,
+  "findings": 4,
+  "findings_from_todays_advisories": 4,
+  "distinct_vulnerabilities": 1,
+  "affected_repos": 4,
+  "affected_packages": 4,
+  "by_severity": {
+    "MEDIUM": 4
+  },
+  "tickets_opened": 4,
+  "fix_prs": 4,
+  "fix_prs_auto_merge": 0,
+  "resolved": 4,
+  "resolved_via_fix_pr": 4,
+  "mean_time_to_resolve_hours": 0.335,
+  "max_time_to_resolve_hours": 0.335
+}

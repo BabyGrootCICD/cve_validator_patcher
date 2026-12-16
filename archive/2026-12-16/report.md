@@ -13,7 +13,7 @@ Window: `2026-12-15 12:00` → `2026-12-16 12:00` (UTC)
 | Dependencies checked | 85807 |
 | Findings discovered today | 4 |
 | …of which from today's advisories | 4 |
-| Still unresolved | 4 |
+| Still unresolved | 0 |
 
 ## Sources
 
@@ -35,10 +35,10 @@ Grouped per repository and package (4 groups, 4 findings). ⭐ = matches an advi
 
 | Status | Repo | Package | Installed | Upgrade to | Vulns | Severity | Ticket | PR |
 |---|---|---|---|---|---|---|---|---|
-| 🔴 open | `Jest-Test-Team/next-js-project` | `semver` (npm) | 7.8.5 | 7.8.6 | [GHSA-rfgr-cjwv-66j6](https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6)⭐ | MEDIUM | [#31](https://github.com/Jest-Test-Team/next-js-project/issues/31) |  |
-| 🔴 open | `Jest-Test-Team/nuclear-safety-pathology-observatory` | `semver` (npm) | 7.8.5 | 7.8.6 | [GHSA-rfgr-cjwv-66j6](https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6)⭐ | MEDIUM | [#22](https://github.com/Jest-Test-Team/nuclear-safety-pathology-observatory/issues/22) |  |
-| 🔴 open | `Twister5-com-tw-Dev-dep/CISSP-Mindset` | `semver` (npm) | 7.7.2 | 7.8.6 | [GHSA-rfgr-cjwv-66j6](https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6)⭐ | MEDIUM | [#40](https://github.com/Twister5-com-tw-Dev-dep/CISSP-Mindset/issues/40) |  |
-| 🔴 open | `cyber-security-dev-dep-mitake-com-tw/pbx_ivr` | `semver` (npm) | 6.3.1 | 6.3.2 | [GHSA-rfgr-cjwv-66j6](https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6)⭐ | MEDIUM | [#5](https://github.com/cyber-security-dev-dep-mitake-com-tw/pbx_ivr/issues/5) |  |
+| 🟢 resolved | `Jest-Test-Team/next-js-project` | `semver` (npm) | 7.8.5 | — | [GHSA-rfgr-cjwv-66j6](https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6)⭐ | MEDIUM | [#31](https://github.com/Jest-Test-Team/next-js-project/issues/31) | [#32](https://github.com/Jest-Test-Team/next-js-project/pull/32) |
+| 🟢 resolved | `Jest-Test-Team/nuclear-safety-pathology-observatory` | `semver` (npm) | 7.8.5 | — | [GHSA-rfgr-cjwv-66j6](https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6)⭐ | MEDIUM | [#22](https://github.com/Jest-Test-Team/nuclear-safety-pathology-observatory/issues/22) | [#23](https://github.com/Jest-Test-Team/nuclear-safety-pathology-observatory/pull/23) |
+| 🟢 resolved | `Twister5-com-tw-Dev-dep/CISSP-Mindset` | `semver` (npm) | 7.7.2 | — | [GHSA-rfgr-cjwv-66j6](https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6)⭐ | MEDIUM | [#40](https://github.com/Twister5-com-tw-Dev-dep/CISSP-Mindset/issues/40) | [#41](https://github.com/Twister5-com-tw-Dev-dep/CISSP-Mindset/pull/41) |
+| 🟢 resolved | `cyber-security-dev-dep-mitake-com-tw/pbx_ivr` | `semver` (npm) | 6.3.1 | — | [GHSA-rfgr-cjwv-66j6](https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6)⭐ | MEDIUM | [#5](https://github.com/cyber-security-dev-dep-mitake-com-tw/pbx_ivr/issues/5) | [#6](https://github.com/cyber-security-dev-dep-mitake-com-tw/pbx_ivr/pull/6) |
 
 ## Exploits / PoCs published
 
