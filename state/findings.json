@@ -690245,6 +690245,62 @@
       "tracker_issue": 41,
       "archived": false,
       "archived_at": null
+    },
+    "2026-12-19": {
+      "advisories": 843,
+      "feeds": [
+        {
+          "source": "CVE (NVD)",
+          "status": "ok",
+          "count": 498
+        },
+        {
+          "source": "OSV",
+          "status": "ok",
+          "count": 47
+        },
+        {
+          "source": "ENISA EUVD",
+          "status": "ok",
+          "count": 567
+        },
+        {
+          "source": "GitHub Advisory Database",
+          "status": "ok",
+          "count": 452
+        },
+        {
+          "source": "OpenSSF Malicious Packages",
+          "status": "ok",
+          "count": 189
+        },
+        {
+          "source": "Vulners",
+          "status": "skipped",
+          "reason": "VULNERS_API_KEY not set"
+        },
+        {
+          "source": "AttackerKB",
+          "status": "skipped",
+          "reason": "ATTACKERKB_API_KEY not set"
+        },
+        {
+          "source": "Sploitus",
+          "status": "ok",
+          "count": 24
+        },
+        {
+          "source": "OWASP Top 10 (CWE mapping)",
+          "status": "ok",
+          "count": 646
+        }
+      ],
+      "repos_scanned": 0,
+      "dependencies": 0,
+      "scan_errors": 0,
+      "tracker_issue": null,
+      "archived": false,
+      "archived_at": null
     }
   }
 }
