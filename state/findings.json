@@ -3989,7 +3989,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.1.1 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:picomatch:GHSA-fc5q-39xc-vjpf": {
@@ -4053,7 +4053,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 5.0.1 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:postcss-selector-parser:GHSA-rj75-hqrm-r3gf": {
@@ -17106,7 +17106,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 4.3.0 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:ip-address:GHSA-h3mg-xc3c-68pw": {
@@ -17568,7 +17568,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 5.0.1 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:semver:GHSA-rfgr-cjwv-66j6": {
@@ -39456,7 +39456,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GHSA-7cfq-22r6-qp73": {
@@ -39488,7 +39488,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/docker/docker:GHSA-pxq6-2prw-chj9": {
@@ -39891,7 +39891,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Agentic-Defense-Matrix-ADM:go.mod:Go:github.com/golang-jwt/jwt:GHSA-mh63-6h87-95cp": {
@@ -52100,7 +52100,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:pbkdf2:GHSA-477h-4r7f-fvrx": {
@@ -73958,7 +73958,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": null
     },
     "Jest-Test-Team/ide-extension:package-lock.json:npm:picomatch:GHSA-fc5q-39xc-vjpf": {
@@ -77731,7 +77731,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 5.0.1 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:postcss:GHSA-6g55-p6wh-862q": {
@@ -80005,7 +80005,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-6m9p-4h64-m6vh": {
@@ -80038,7 +80038,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-7cfq-22r6-qp73": {
@@ -80070,7 +80070,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-pxq6-2prw-chj9": {
@@ -80103,7 +80103,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-rg2x-37c3-w2rh": {
@@ -80136,7 +80136,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-vp62-88p7-qqf5": {
@@ -80169,7 +80169,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GHSA-x86f-5xw2-fm2r": {
@@ -80202,7 +80202,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2025-3829": {
@@ -80235,7 +80235,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-4883": {
@@ -80268,7 +80268,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-4887": {
@@ -80301,7 +80301,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5617": {
@@ -80334,7 +80334,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5668": {
@@ -80367,7 +80367,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-5746": {
@@ -80400,7 +80400,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/docker/docker:GO-2026-7067": {
@@ -80433,7 +80433,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to v25.0.19-0.20260930191804-250d0dd1b699+incompatible failed in `services/adm-stack/source/go.mod`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:services/adm-stack/source/go.mod:Go:github.com/golang-jwt/jwt:GHSA-mh63-6h87-95cp": {
@@ -102855,7 +102855,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T07:15:37.997641151Z",
       "last_seen": "2026-12-22T07:15:37.997641151Z",
       "resolved_at": null,
@@ -102866,8 +102866,12 @@
         "body_hash": 4411325410957095168,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 24,
+        "url": "https://github.com/Jest-Test-Team/nuclear-safety-pathology-observatory/pull/24",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/nuclear-safety-pathology-observatory:infra/pulumi/package-lock.json:npm:ip-address:GHSA-22jq-vg5j-6vgg": {
@@ -107607,7 +107611,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 8.1.1 failed in `apps/frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/redis-lab:apps/frontend/package-lock.json:npm:picomatch:GHSA-3v7f-55p6-f55p": {
@@ -113561,8 +113565,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
-      "note": "Automatic upgrade to 8.1.1 failed in `src/lab-contexteng-main/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T02_28_31_362Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 2,
+      "note": "Automatic upgrade to 8.1.1 failed in `src/lab-contexteng-main/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-22T07_22_07_385Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/lab-contexteng-main/package-lock.json:npm:picomatch:GHSA-3v7f-55p6-f55p": {
       "finding": {
@@ -127352,7 +127356,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 0.23.1 failed in `src/ru-dev-path-py-master/requirements-dev.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/requirements-dev.txt:PyPI:docutils:GHSA-v94f-35v7-v735": {
@@ -127384,7 +127388,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 0.23.1 failed in `src/ru-dev-path-py-master/requirements-dev.txt`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/requirements-dev.txt:PyPI:idna:GHSA-65pc-fj4g-8rjx": {
@@ -168721,7 +168725,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 4.3.0 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:js-yaml:GHSA-2883-xcg3-v3hh": {
@@ -168997,7 +169001,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 5.0.1 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:semver:GHSA-rfgr-cjwv-66j6": {
@@ -175567,7 +175571,7 @@
         "new_today": false
       },
       "day": "2026-12-22",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-22T07:15:37.997641151Z",
       "last_seen": "2026-12-22T07:15:37.997641151Z",
       "resolved_at": null,
@@ -175578,8 +175582,12 @@
         "body_hash": 5400494390811635579,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 77,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/jef/pull/77",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/local-connection-gui-inspector:pnpm-lock.yaml:npm:nanoid:GHSA-28wg-ghj8-5hjv": {
