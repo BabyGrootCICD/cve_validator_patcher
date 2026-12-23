@@ -5973,7 +5973,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 0.37.2 failed in `app/src-tauri/Cargo.lock`: cargo update -p tao@0.35.3 --precise 0.37.2: hed: crates.io index\nrequired by package `tauri-runtime-wry v2.11.4`\n    ... which satisfies dependency `tauri-runtime-wry = \"^2.11.4\"` (locked to 2.11.4) of package `tauri v2.11.5`\n    ... which satisfies dependency `tauri = \"^2\"` (locked to 2.11.5) of package `systematic-life v0.1.0 (/home/runner/work/_temp/vuln-sentinel/BabyGrootCICD__Efficient-Learn"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/src-tauri/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
@@ -177763,7 +177763,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 0.37.2 failed in `src-tauri/Cargo.lock`: cargo update -p tao@0.35.3 --precise 0.37.2: .io index\nrequired by package `tauri-runtime-wry v2.11.4`\n    ... which satisfies dependency `tauri-runtime-wry = \"^2.11.4\"` (locked to 2.11.4) of package `tauri v2.11.5`\n    ... which satisfies dependency `tauri = \"^2.11.2\"` (locked to 2.11.5) of package `local-inspector v0.1.0 (/home/runner/work/_temp/vuln-sentinel/cyber-security-dev-dep-mitake-com-tw"
     },
     "cyber-security-dev-dep-mitake-com-tw/local-connection-gui-inspector:src-tauri/Cargo.lock:crates.io:tokio:RUSTSEC-2026-0386": {
