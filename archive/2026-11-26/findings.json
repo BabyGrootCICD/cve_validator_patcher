@@ -1,0 +1,291 @@
+[
+  {
+    "finding": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "file": "packages/n8n-nodes-agentforge-guard/package-lock.json",
+      "ecosystem": "npm",
+      "package": "glob",
+      "version": "11.1.0",
+      "vuln_id": "GHSA-3g3m-2fjr-6pw4",
+      "aliases": [
+        "CVE-2026-118773"
+      ],
+      "summary": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+      "severity": "MEDIUM",
+      "fixed": "13.0.7",
+      "new_today": false
+    },
+    "day": "2026-11-26",
+    "status": "resolved",
+    "first_seen": "2026-11-26T00:38:52.518963390Z",
+    "last_seen": "2026-12-26T08:40:28.384935553Z",
+    "resolved_at": "2026-12-26T15:12:40.088171063Z",
+    "issue": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "number": 33,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/issues/33",
+      "body_hash": 16274845041667176390,
+      "open": false
+    },
+    "pr": {
+      "number": 39,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/pull/39",
+      "auto_merge": false
+    },
+    "fix_attempts": 1,
+    "note": "regressed on 2026-12-22"
+  },
+  {
+    "finding": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "file": "packages/n8n-nodes-agentforge-guard/package-lock.json",
+      "ecosystem": "npm",
+      "package": "minimatch",
+      "version": "10.2.6",
+      "vuln_id": "GHSA-g3hv-75wg-m249",
+      "aliases": [
+        "CVE-2026-118764"
+      ],
+      "summary": "minimatch has potential denial of service via globparts amplification",
+      "severity": "MEDIUM",
+      "fixed": "11.0.1",
+      "new_today": false
+    },
+    "day": "2026-11-26",
+    "status": "resolved",
+    "first_seen": "2026-11-26T00:38:52.518963390Z",
+    "last_seen": "2026-12-26T08:40:28.384935553Z",
+    "resolved_at": "2026-12-26T15:12:40.088171063Z",
+    "issue": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "number": 34,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/issues/34",
+      "body_hash": 4895070803558139958,
+      "open": false
+    },
+    "pr": {
+      "number": 39,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/pull/39",
+      "auto_merge": false
+    },
+    "fix_attempts": 1,
+    "note": null
+  },
+  {
+    "finding": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "file": "packages/n8n-nodes-agentforge-guard/package-lock.json",
+      "ecosystem": "npm",
+      "package": "qs",
+      "version": "6.16.0",
+      "vuln_id": "GHSA-6pq8-jhm2-2vcw",
+      "aliases": [
+        "CVE-2026-110816"
+      ],
+      "summary": "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)",
+      "severity": "MEDIUM",
+      "fixed": "6.16.1",
+      "new_today": false
+    },
+    "day": "2026-11-26",
+    "status": "resolved",
+    "first_seen": "2026-11-26T00:38:52.518963390Z",
+    "last_seen": "2026-12-23T11:47:44.313801981Z",
+    "resolved_at": "2026-12-23T19:17:26.378910452Z",
+    "issue": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "number": 35,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/issues/35",
+      "body_hash": 7720277259291576698,
+      "open": false
+    },
+    "pr": {
+      "number": 39,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/pull/39",
+      "auto_merge": false
+    },
+    "fix_attempts": 1,
+    "note": null
+  },
+  {
+    "finding": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "file": "packages/n8n-nodes-agentforge-guard/package-lock.json",
+      "ecosystem": "npm",
+      "package": "stream-json",
+      "version": "1.9.1",
+      "vuln_id": "GHSA-528h-pc64-c93x",
+      "aliases": [
+        "CVE-2026-71429"
+      ],
+      "summary": "stream-json: pick/ignore/filter/replace filters are O(depth²) on nested input — small crafted JSON blocks the event loop for seconds→minutes (DoS)",
+      "severity": "MEDIUM",
+      "fixed": "3.5.0",
+      "new_today": false
+    },
+    "day": "2026-11-26",
+    "status": "resolved",
+    "first_seen": "2026-11-26T00:38:52.518963390Z",
+    "last_seen": "2026-12-23T11:47:44.313801981Z",
+    "resolved_at": "2026-12-23T19:17:26.378910452Z",
+    "issue": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "number": 36,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/issues/36",
+      "body_hash": 16734611461304174858,
+      "open": false
+    },
+    "pr": {
+      "number": 39,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/pull/39",
+      "auto_merge": false
+    },
+    "fix_attempts": 1,
+    "note": null
+  },
+  {
+    "finding": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "file": "packages/n8n-nodes-agentforge-guard/package-lock.json",
+      "ecosystem": "npm",
+      "package": "stream-json",
+      "version": "1.9.1",
+      "vuln_id": "GHSA-hqr4-qq8f-hg3x",
+      "aliases": [
+        "CVE-2026-104182"
+      ],
+      "summary": "stream-json: JSONC parser and verifier re-scan the whole accumulated comment on every input chunk",
+      "severity": "MEDIUM",
+      "fixed": "3.6.0",
+      "new_today": false
+    },
+    "day": "2026-11-26",
+    "status": "resolved",
+    "first_seen": "2026-11-26T00:38:52.518963390Z",
+    "last_seen": "2026-12-23T11:47:44.313801981Z",
+    "resolved_at": "2026-12-23T19:17:26.378910452Z",
+    "issue": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "number": 36,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/issues/36",
+      "body_hash": 16734611461304174858,
+      "open": false
+    },
+    "pr": {
+      "number": 39,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/pull/39",
+      "auto_merge": false
+    },
+    "fix_attempts": 1,
+    "note": null
+  },
+  {
+    "finding": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "file": "packages/n8n-nodes-agentforge-guard/package-lock.json",
+      "ecosystem": "npm",
+      "package": "stream-json",
+      "version": "1.9.1",
+      "vuln_id": "GHSA-mjw6-4jj6-33hc",
+      "aliases": [
+        "CVE-2026-104183"
+      ],
+      "summary": "stream-json has a prototype pollution issue: Assembler writes this.current[this.key] on plain objects",
+      "severity": "MEDIUM",
+      "fixed": "3.6.0",
+      "new_today": false
+    },
+    "day": "2026-11-26",
+    "status": "resolved",
+    "first_seen": "2026-11-26T00:38:52.518963390Z",
+    "last_seen": "2026-12-23T11:47:44.313801981Z",
+    "resolved_at": "2026-12-23T19:17:26.378910452Z",
+    "issue": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "number": 36,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/issues/36",
+      "body_hash": 16734611461304174858,
+      "open": false
+    },
+    "pr": {
+      "number": 39,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/pull/39",
+      "auto_merge": false
+    },
+    "fix_attempts": 1,
+    "note": null
+  },
+  {
+    "finding": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "file": "packages/n8n-nodes-agentforge-guard/package-lock.json",
+      "ecosystem": "npm",
+      "package": "uuid",
+      "version": "10.0.0",
+      "vuln_id": "GHSA-w5hq-g745-h8pq",
+      "aliases": [
+        "CVE-2026-41907",
+        "CVE-2026-41988"
+      ],
+      "summary": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided",
+      "severity": "MEDIUM",
+      "fixed": "11.1.1",
+      "new_today": false
+    },
+    "day": "2026-11-26",
+    "status": "resolved",
+    "first_seen": "2026-11-26T00:38:52.518963390Z",
+    "last_seen": "2026-12-26T08:40:28.384935553Z",
+    "resolved_at": "2026-12-26T15:12:40.088171063Z",
+    "issue": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "number": 37,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/issues/37",
+      "body_hash": 2368457764947225983,
+      "open": false
+    },
+    "pr": {
+      "number": 39,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/pull/39",
+      "auto_merge": false
+    },
+    "fix_attempts": 1,
+    "note": "regressed on 2026-12-22"
+  },
+  {
+    "finding": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "file": "packages/n8n-nodes-agentforge-guard/package-lock.json",
+      "ecosystem": "npm",
+      "package": "zod",
+      "version": "3.25.76",
+      "vuln_id": "GHSA-mrhx-c7xc-m3w5",
+      "aliases": [
+        "CVE-2023-54404"
+      ],
+      "summary": "Zod can exhaust memory while validating oversized constrained collections",
+      "severity": "HIGH",
+      "fixed": "4.6.6",
+      "new_today": false
+    },
+    "day": "2026-11-26",
+    "status": "resolved",
+    "first_seen": "2026-11-26T00:38:52.518963390Z",
+    "last_seen": "2026-12-23T11:47:44.313801981Z",
+    "resolved_at": "2026-12-23T19:17:26.378910452Z",
+    "issue": {
+      "repo": "dennislee928/AgentForge-Guard",
+      "number": 38,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/issues/38",
+      "body_hash": 10123273785654479574,
+      "open": true
+    },
+    "pr": {
+      "number": 39,
+      "url": "https://github.com/dennislee928/AgentForge-Guard/pull/39",
+      "auto_merge": false
+    },
+    "fix_attempts": 1,
+    "note": "regressed on 2026-12-22"
+  }
+]
