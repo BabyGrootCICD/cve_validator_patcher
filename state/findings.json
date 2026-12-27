@@ -164553,7 +164553,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 1,
+      "fix_attempts": 2,
       "note": "Automatic upgrade to 6.9.0 failed in `Cargo.lock`: cargo update -p zbus@5.18.0 --precise 6.9.0: esskit_winit = \"^0.32.0\"` (locked to 0.32.2) of package `egui-winit v0.35.0`\n    ... which satisfies dependency `egui-winit = \"^0.35.0\"` (locked to 0.35.0) of package `eframe v0.35.0`\n    ... which satisfies dependency `eframe = \"^0.35\"` (locked to 0.35.0) of package `ble-presence-lock v0.1.0 (/home/runner/work/_temp/vuln-sentinel/cyber-security-dev-dep"
     },
     "cyber-security-dev-dep-mitake-com-tw/BLE-off-seat-Presence-Lock:Cargo.lock:crates.io:zbus_names:RUSTSEC-2026-0371": {
