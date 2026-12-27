@@ -70185,7 +70185,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/Telco-Kerobos:web/pnpm-lock.yaml:npm:fast-uri:GHSA-w74x-v6f9-j3xg": {
       "finding": {
@@ -70217,7 +70217,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/Telco-Kerobos:web/pnpm-lock.yaml:npm:fast-uri:GHSA-wjr9-j795-jxcr": {
       "finding": {
@@ -70249,7 +70249,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/Telco-Kerobos:web/pnpm-lock.yaml:npm:fast-uri:GHSA-xhq7-xmqj-769h": {
       "finding": {
@@ -70281,7 +70281,7 @@
       },
       "pr": null,
       "fix_attempts": 0,
-      "note": null
+      "note": "No fixed release is published yet; Dependabot security updates enabled to pick one up automatically."
     },
     "Jest-Test-Team/XDevice-infocard:implementations/04-web3-sbt-contacts/backend-relayer/go.mod:Go:golang.org/x/crypto:GHSA-45gg-vh54-h5m9": {
       "finding": {
