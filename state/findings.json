@@ -51618,7 +51618,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-2vgq-wchc-25w7": {
@@ -51650,7 +51650,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-4487-j8r4-4g2f": {
@@ -51682,7 +51682,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-4642-5mcj-2rqw": {
@@ -51714,7 +51714,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-4f24-j528-49r3": {
@@ -51746,7 +51746,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-525v-9gp9-w22h": {
@@ -51778,7 +51778,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-5cwg-6vw7-rj6p": {
@@ -51810,7 +51810,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-5x38-2vff-x55p": {
@@ -51842,7 +51842,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-6889-vf6x-f3g5": {
@@ -51874,7 +51874,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-6cv4-p8m7-4r25": {
@@ -51906,7 +51906,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-6qrw-m8cv-hcxf": {
@@ -51938,7 +51938,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-6wvx-3r32-xmcg": {
@@ -51970,7 +51970,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-7wch-p9px-956x": {
@@ -52002,7 +52002,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-86w9-cpqp-85rv": {
@@ -52066,7 +52066,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-9wg5-mj3p-v49q": {
@@ -52098,7 +52098,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-h46v-rmh6-fq4f": {
@@ -52130,7 +52130,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-h6cr-wjv9-3cpp": {
@@ -52162,7 +52162,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-hqq3-7jhf-c5jx": {
@@ -52194,7 +52194,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-j8rw-jp99-435v": {
@@ -52226,7 +52226,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-jc66-7q78-782g": {
@@ -52258,7 +52258,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-rhr8-3pm8-cq29": {
@@ -52290,7 +52290,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-w4xr-hqv8-ch44": {
@@ -52322,7 +52322,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
+      "fix_attempts": 7,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-w73w-hhm4-q25p": {
@@ -52354,7 +52354,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:parse5:GHSA-wp8c-jm64-5g84": {
@@ -77345,8 +77345,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-2g46-22mc-6gwp": {
       "finding": {
@@ -77377,8 +77377,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-2vgq-wchc-25w7": {
       "finding": {
@@ -77409,8 +77409,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-4487-j8r4-4g2f": {
       "finding": {
@@ -77441,8 +77441,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-4642-5mcj-2rqw": {
       "finding": {
@@ -77473,8 +77473,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-4f24-j528-49r3": {
       "finding": {
@@ -77505,8 +77505,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-525v-9gp9-w22h": {
       "finding": {
@@ -77537,8 +77537,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-5cwg-6vw7-rj6p": {
       "finding": {
@@ -77569,8 +77569,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-5m6q-g25r-mvwx": {
       "finding": {
@@ -77601,8 +77601,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-5x38-2vff-x55p": {
       "finding": {
@@ -77633,8 +77633,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-6889-vf6x-f3g5": {
       "finding": {
@@ -77665,8 +77665,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-6cv4-p8m7-4r25": {
       "finding": {
@@ -77697,8 +77697,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-6qrw-m8cv-hcxf": {
       "finding": {
@@ -77729,8 +77729,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-6wvx-3r32-xmcg": {
       "finding": {
@@ -77761,8 +77761,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-7wch-p9px-956x": {
       "finding": {
@@ -77793,8 +77793,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-86w9-cpqp-85rv": {
       "finding": {
@@ -77857,8 +77857,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-9wg5-mj3p-v49q": {
       "finding": {
@@ -77889,8 +77889,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-h46v-rmh6-fq4f": {
       "finding": {
@@ -77921,8 +77921,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-h6cr-wjv9-3cpp": {
       "finding": {
@@ -77953,8 +77953,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-hqq3-7jhf-c5jx": {
       "finding": {
@@ -77985,8 +77985,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-j8rw-jp99-435v": {
       "finding": {
@@ -78017,8 +78017,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-jc66-7q78-782g": {
       "finding": {
@@ -78049,8 +78049,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-ppp5-5v6c-4jwp": {
       "finding": {
@@ -78081,8 +78081,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-q67f-28xg-22rw": {
       "finding": {
@@ -78113,8 +78113,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-rhr8-3pm8-cq29": {
       "finding": {
@@ -78145,8 +78145,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-w4xr-hqv8-ch44": {
       "finding": {
@@ -78177,8 +78177,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-w73w-hhm4-q25p": {
       "finding": {
@@ -78209,8 +78209,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 1.4.4 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:on-headers:GHSA-76c9-3jph-rj3q": {
       "finding": {
@@ -124319,8 +124319,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-28T19_32_21_430Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-554w-wpv2-vw27": {
       "finding": {
@@ -124529,8 +124529,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-02T22_26_37_348Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-28T19_32_21_430Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-6cv4-p8m7-4r25": {
       "finding": {
@@ -124561,8 +124561,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-02T22_26_37_348Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-28T19_32_21_430Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-86w9-cpqp-85rv": {
       "finding": {
@@ -124773,8 +124773,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-02T22_26_37_348Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-28T19_32_21_430Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-ppp5-5v6c-4jwp": {
       "finding": {
@@ -124879,8 +124879,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 1.4.4 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-02T22_26_37_348Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-28T19_32_21_430Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-w73w-hhm4-q25p": {
       "finding": {
@@ -124911,8 +124911,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 1.4.4 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-02T22_26_37_348Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-28T19_32_21_430Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-wxgw-qj99-44c2": {
       "finding": {
