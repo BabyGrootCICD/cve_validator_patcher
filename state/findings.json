@@ -4385,8 +4385,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-343g-5v7x-x325": {
       "finding": {
@@ -4417,8 +4417,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-34x7-hfp2-rc4v": {
       "finding": {
@@ -4485,8 +4485,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
       "finding": {
@@ -4517,8 +4517,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-83g3-92jg-28cx": {
       "finding": {
@@ -4657,8 +4657,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
       "finding": {
@@ -4689,8 +4689,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-9pfw-68pj-348w": {
       "finding": {
@@ -4721,8 +4721,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-9ppj-qmqm-q256": {
       "finding": {
@@ -4789,8 +4789,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-gvrf-jx37-rjv5": {
       "finding": {
@@ -4821,8 +4821,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-gvwx-54wh-qm9j": {
       "finding": {
@@ -4889,8 +4889,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-hqgx-p3r3-2cfg": {
       "finding": {
@@ -4921,8 +4921,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-mhqm-9wj8-w7r4": {
       "finding": {
@@ -4953,8 +4953,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-mpg7-vg3p-wc3m": {
       "finding": {
@@ -4985,8 +4985,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-qffp-2rhf-9h96": {
       "finding": {
@@ -5053,8 +5053,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-r292-9mhp-454m": {
       "finding": {
@@ -5229,8 +5229,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tar:GHSA-xm6h-2993-3ch9": {
       "finding": {
@@ -5261,8 +5261,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "BabyGrootCICD/Efficient-Learning-and-Sustainable-Recovery:app/package-lock.json:npm:tinypool:GHSA-5gmw-xhrv-c9v3": {
       "finding": {
@@ -17818,7 +17818,7 @@
         "new_today": false
       },
       "day": "2026-12-29",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-29T22:22:23.637044648Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -17829,8 +17829,12 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-343g-5v7x-x325": {
@@ -17850,7 +17854,7 @@
         "new_today": false
       },
       "day": "2026-12-08",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-08T02:31:20.958384397Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -17861,9 +17865,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-34x7-hfp2-rc4v": {
       "finding": {
@@ -17918,7 +17926,7 @@
         "new_today": false
       },
       "day": "2026-12-08",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-08T02:31:20.958384397Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -17929,9 +17937,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
       "finding": {
@@ -17950,7 +17962,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -17961,9 +17973,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-83g3-92jg-28cx": {
       "finding": {
@@ -18090,7 +18106,7 @@
         "new_today": false
       },
       "day": "2026-12-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-06T01:53:47.454150417Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18101,9 +18117,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 7,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
       "finding": {
@@ -18122,7 +18142,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18133,9 +18153,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-9pfw-68pj-348w": {
       "finding": {
@@ -18154,7 +18178,7 @@
         "new_today": false
       },
       "day": "2026-12-29",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-29T22:22:23.637044648Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18165,8 +18189,12 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-9ppj-qmqm-q256": {
@@ -18222,7 +18250,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18233,9 +18261,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-gvrf-jx37-rjv5": {
       "finding": {
@@ -18254,7 +18286,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18265,9 +18297,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-gvwx-54wh-qm9j": {
       "finding": {
@@ -18322,7 +18358,7 @@
         "new_today": false
       },
       "day": "2026-12-29",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-29T22:22:23.637044648Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18333,8 +18369,12 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-hqgx-p3r3-2cfg": {
@@ -18354,7 +18394,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18365,9 +18405,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-mhqm-9wj8-w7r4": {
       "finding": {
@@ -18386,7 +18430,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18397,9 +18441,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-mpg7-vg3p-wc3m": {
       "finding": {
@@ -18418,7 +18466,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18429,9 +18477,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-qffp-2rhf-9h96": {
       "finding": {
@@ -18486,7 +18538,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18497,9 +18549,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-r292-9mhp-454m": {
       "finding": {
@@ -18662,7 +18718,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18673,9 +18729,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tar:GHSA-xm6h-2993-3ch9": {
       "finding": {
@@ -18694,7 +18754,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -18705,9 +18765,13 @@
         "body_hash": 5432189020076662158,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 17,
+        "url": "https://github.com/BabyGrootCICD/hermes_agent_setup_guide/pull/17",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "BabyGrootCICD/hermes_agent_setup_guide:app/package-lock.json:npm:tmp:GHSA-ph9p-34f9-6g65": {
       "finding": {
@@ -51810,7 +51874,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-2vgq-wchc-25w7": {
@@ -51842,7 +51906,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-4487-j8r4-4g2f": {
@@ -51874,7 +51938,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-4642-5mcj-2rqw": {
@@ -51906,7 +51970,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-4f24-j528-49r3": {
@@ -51938,7 +52002,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-4f2g-8g52-xpr2": {
@@ -51970,7 +52034,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-525v-9gp9-w22h": {
@@ -52002,7 +52066,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-5cwg-6vw7-rj6p": {
@@ -52034,7 +52098,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-5x38-2vff-x55p": {
@@ -52066,7 +52130,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-6889-vf6x-f3g5": {
@@ -52098,7 +52162,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-6cv4-p8m7-4r25": {
@@ -52130,7 +52194,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-6qrw-m8cv-hcxf": {
@@ -52162,7 +52226,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-6wvx-3r32-xmcg": {
@@ -52194,7 +52258,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-7748-3pxh-4r6r": {
@@ -52226,7 +52290,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-7wch-p9px-956x": {
@@ -52258,7 +52322,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-86w9-cpqp-85rv": {
@@ -52322,7 +52386,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-9wg5-mj3p-v49q": {
@@ -52354,7 +52418,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-c2f4-jhh5-6jxf": {
@@ -52386,7 +52450,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-h46v-rmh6-fq4f": {
@@ -52418,7 +52482,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-h6cr-wjv9-3cpp": {
@@ -52450,7 +52514,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-hqq3-7jhf-c5jx": {
@@ -52482,7 +52546,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-j8rw-jp99-435v": {
@@ -52514,7 +52578,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-j9p8-jr9h-jf4f": {
@@ -52546,7 +52610,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-jc66-7q78-782g": {
@@ -52578,7 +52642,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-mvv2-m5qf-cfcc": {
@@ -52610,7 +52674,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-q5xr-2c22-5qfr": {
@@ -52642,7 +52706,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-rhr8-3pm8-cq29": {
@@ -52674,7 +52738,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-v27q-xm59-5w47": {
@@ -52706,7 +52770,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-w4xr-hqv8-ch44": {
@@ -52738,7 +52802,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.4.3 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-w73w-hhm4-q25p": {
@@ -52770,7 +52834,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:node-forge:GHSA-x728-49rf-gm68": {
@@ -52802,7 +52866,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/Dastacenter_Builder_Simulator:package-lock.json:npm:parse5:GHSA-wp8c-jm64-5g84": {
@@ -77793,7 +77857,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-2g46-22mc-6gwp": {
@@ -77825,7 +77889,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-2vgq-wchc-25w7": {
@@ -77857,7 +77921,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-4487-j8r4-4g2f": {
@@ -77889,7 +77953,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-4642-5mcj-2rqw": {
@@ -77921,7 +77985,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-4f24-j528-49r3": {
@@ -77953,7 +78017,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
+      "fix_attempts": 5,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-4f2g-8g52-xpr2": {
@@ -77985,8 +78049,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-525v-9gp9-w22h": {
       "finding": {
@@ -78017,7 +78081,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-5cwg-6vw7-rj6p": {
@@ -78049,7 +78113,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-5m6q-g25r-mvwx": {
@@ -78081,7 +78145,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-5x38-2vff-x55p": {
@@ -78113,7 +78177,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-6889-vf6x-f3g5": {
@@ -78145,7 +78209,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-6cv4-p8m7-4r25": {
@@ -78177,7 +78241,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-6qrw-m8cv-hcxf": {
@@ -78209,7 +78273,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-6wvx-3r32-xmcg": {
@@ -78241,7 +78305,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-7748-3pxh-4r6r": {
@@ -78273,8 +78337,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-7wch-p9px-956x": {
       "finding": {
@@ -78305,7 +78369,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-86w9-cpqp-85rv": {
@@ -78369,7 +78433,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-9wg5-mj3p-v49q": {
@@ -78401,7 +78465,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-c2f4-jhh5-6jxf": {
@@ -78433,8 +78497,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-h46v-rmh6-fq4f": {
       "finding": {
@@ -78465,7 +78529,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-h6cr-wjv9-3cpp": {
@@ -78497,7 +78561,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-hqq3-7jhf-c5jx": {
@@ -78529,7 +78593,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-j8rw-jp99-435v": {
@@ -78561,7 +78625,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-j9p8-jr9h-jf4f": {
@@ -78593,7 +78657,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-jc66-7q78-782g": {
@@ -78625,7 +78689,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-mvv2-m5qf-cfcc": {
@@ -78657,8 +78721,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-ppp5-5v6c-4jwp": {
       "finding": {
@@ -78689,7 +78753,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-q5xr-2c22-5qfr": {
@@ -78721,7 +78785,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-q67f-28xg-22rw": {
@@ -78753,7 +78817,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 13,
+      "fix_attempts": 14,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-rhr8-3pm8-cq29": {
@@ -78785,7 +78849,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-v27q-xm59-5w47": {
@@ -78817,7 +78881,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
+      "fix_attempts": 4,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-w4xr-hqv8-ch44": {
@@ -78849,7 +78913,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
+      "fix_attempts": 11,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-w73w-hhm4-q25p": {
@@ -78881,7 +78945,7 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
+      "fix_attempts": 8,
       "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:node-forge:GHSA-x728-49rf-gm68": {
@@ -78913,8 +78977,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:on-headers:GHSA-76c9-3jph-rj3q": {
       "finding": {
@@ -79489,8 +79553,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-2h56-6pjq-xv8m": {
       "finding": {
@@ -79521,8 +79585,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-343g-5v7x-x325": {
       "finding": {
@@ -79553,8 +79617,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-34x7-hfp2-rc4v": {
       "finding": {
@@ -79585,8 +79649,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-5qxq-cgm8-6j7r": {
       "finding": {
@@ -79617,8 +79681,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-7c32-79xj-j3jp": {
       "finding": {
@@ -79649,8 +79713,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-83g3-92jg-28cx": {
       "finding": {
@@ -79681,8 +79745,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-8qq5-rm4j-mr97": {
       "finding": {
@@ -79713,8 +79777,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-8x88-c5mf-7j5w": {
       "finding": {
@@ -79745,8 +79809,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-9239-v992-p74f": {
       "finding": {
@@ -79777,8 +79841,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-9hmx-4f52-v64x": {
       "finding": {
@@ -79809,8 +79873,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-9pfw-68pj-348w": {
       "finding": {
@@ -79841,8 +79905,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-9ppj-qmqm-q256": {
       "finding": {
@@ -79873,8 +79937,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-ffhw-4r4q-5cwv": {
       "finding": {
@@ -79905,8 +79969,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-gvrf-jx37-rjv5": {
       "finding": {
@@ -79937,8 +80001,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-gvwx-54wh-qm9j": {
       "finding": {
@@ -79969,8 +80033,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-hjrx-998g-jwmr": {
       "finding": {
@@ -80001,8 +80065,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-hqgx-p3r3-2cfg": {
       "finding": {
@@ -80033,8 +80097,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-mhqm-9wj8-w7r4": {
       "finding": {
@@ -80065,8 +80129,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-mpg7-vg3p-wc3m": {
       "finding": {
@@ -80097,8 +80161,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-qffp-2rhf-9h96": {
       "finding": {
@@ -80129,8 +80193,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-qv2w-fc3h-pm27": {
       "finding": {
@@ -80161,8 +80225,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-r292-9mhp-454m": {
       "finding": {
@@ -80193,8 +80257,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-r6q2-hw4h-h46w": {
       "finding": {
@@ -80225,8 +80289,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-vmf3-w455-68vh": {
       "finding": {
@@ -80257,8 +80321,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-w8wr-v893-vjvp": {
       "finding": {
@@ -80289,8 +80353,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 12,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 13,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-wpwg-r92p-fjjh": {
       "finding": {
@@ -80321,8 +80385,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:tar:GHSA-xm6h-2993-3ch9": {
       "finding": {
@@ -80353,8 +80417,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `pnpm-lock.yaml`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "Jest-Test-Team/inclusive-ai-trust-gateway:pnpm-lock.yaml:npm:terser:GHSA-6jpm-p5cq-9q44": {
       "finding": {
@@ -96709,7 +96773,7 @@
         "new_today": false
       },
       "day": "2026-12-29",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-29T22:22:23.637044648Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -96720,8 +96784,12 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-343g-5v7x-x325": {
@@ -96741,7 +96809,7 @@
         "new_today": false
       },
       "day": "2026-12-08",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-08T02:31:20.958384397Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -96752,9 +96820,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-34x7-hfp2-rc4v": {
       "finding": {
@@ -96809,7 +96881,7 @@
         "new_today": false
       },
       "day": "2026-12-08",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-08T02:31:20.958384397Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -96820,9 +96892,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-5vw7-xqq4-x9hg": {
       "finding": {
@@ -96841,7 +96917,7 @@
         "new_today": false
       },
       "day": "2026-12-29",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-29T22:22:23.637044648Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -96852,8 +96928,12 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
@@ -96873,7 +96953,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -96884,9 +96964,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-83g3-92jg-28cx": {
       "finding": {
@@ -97013,7 +97097,7 @@
         "new_today": false
       },
       "day": "2026-12-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-06T01:53:47.454150417Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97024,9 +97108,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 7,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
       "finding": {
@@ -97045,7 +97133,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97056,9 +97144,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-9pfw-68pj-348w": {
       "finding": {
@@ -97077,7 +97169,7 @@
         "new_today": false
       },
       "day": "2026-12-29",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-29T22:22:23.637044648Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97088,8 +97180,12 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-9ppj-qmqm-q256": {
@@ -97145,7 +97241,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97156,9 +97252,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-gvrf-jx37-rjv5": {
       "finding": {
@@ -97177,7 +97277,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97188,9 +97288,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-gvwx-54wh-qm9j": {
       "finding": {
@@ -97245,7 +97349,7 @@
         "new_today": false
       },
       "day": "2026-12-29",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-29T22:22:23.637044648Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97256,8 +97360,12 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-hqgx-p3r3-2cfg": {
@@ -97277,7 +97385,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97288,9 +97396,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-mhqm-9wj8-w7r4": {
       "finding": {
@@ -97309,7 +97421,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97320,9 +97432,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-mpg7-vg3p-wc3m": {
       "finding": {
@@ -97341,7 +97457,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97352,9 +97468,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-p96f-8xj2-g85p": {
       "finding": {
@@ -97373,7 +97493,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97384,9 +97504,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-ph3c-p786-j4rp": {
       "finding": {
@@ -97405,7 +97529,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97416,9 +97540,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-qffp-2rhf-9h96": {
       "finding": {
@@ -97473,7 +97601,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97484,9 +97612,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-r292-9mhp-454m": {
       "finding": {
@@ -97649,7 +97781,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97660,9 +97792,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:tar:GHSA-xm6h-2993-3ch9": {
       "finding": {
@@ -97681,7 +97817,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -97692,9 +97828,13 @@
         "body_hash": 5476544825285424082,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `cwa-weather-app/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 5,
+        "url": "https://github.com/Jest-Test-Team/next-js-project2/pull/5",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "Jest-Test-Team/next-js-project2:cwa-weather-app/package-lock.json:npm:undici:GHSA-2gqq-gqf2-x968": {
       "finding": {
@@ -125247,8 +125387,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 4,
-      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T08_16_31_607Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 5,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-4f2g-8g52-xpr2": {
       "finding": {
@@ -125279,8 +125419,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-554w-wpv2-vw27": {
       "finding": {
@@ -125489,8 +125629,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T08_16_31_607Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-6cv4-p8m7-4r25": {
       "finding": {
@@ -125521,8 +125661,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T08_16_31_607Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-7748-3pxh-4r6r": {
       "finding": {
@@ -125553,8 +125693,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-86w9-cpqp-85rv": {
       "finding": {
@@ -125695,8 +125835,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-cfm4-qjh2-4765": {
       "finding": {
@@ -125797,8 +125937,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T08_16_31_607Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-j9p8-jr9h-jf4f": {
       "finding": {
@@ -125829,8 +125969,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T08_16_31_607Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-mvv2-m5qf-cfcc": {
       "finding": {
@@ -125861,8 +126001,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-ppp5-5v6c-4jwp": {
       "finding": {
@@ -125931,8 +126071,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T08_16_31_607Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-q67f-28xg-22rw": {
       "finding": {
@@ -125999,8 +126139,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T08_16_31_607Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-w4xr-hqv8-ch44": {
       "finding": {
@@ -126031,8 +126171,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T08_16_31_607Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-w73w-hhm4-q25p": {
       "finding": {
@@ -126063,8 +126203,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 7,
-      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T08_16_31_607Z-eresolve-report.txt\nnpm error A complete log of this run can be "
+      "fix_attempts": 8,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-forge:GHSA-wxgw-qj99-44c2": {
       "finding": {
@@ -126165,8 +126305,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 1.5.0 failed in `src/ru-dev-path-py-master/frontend/package-lock.json`: npm install --package-lock-only --ignore-scripts --no-audit --no-fund: eam dependency conflict, or retry this command with --force or --legacy-peer-deps to accept an incorrect (and potentially broken) dependency resolution.\nnpm error\nnpm error\nnpm error For a full report see:\nnpm error /home/runner/.npm/_logs/2026-12-29T22_29_00_171Z-eresolve-report.txt\nnpm error A complete log of this run can be "
     },
     "Jest-Test-Team/redis-lab:src/ru-dev-path-py-master/frontend/package-lock.json:npm:node-notifier:GHSA-5fw9-fq32-wv5p": {
       "finding": {
@@ -158676,7 +158816,7 @@
         "new_today": false
       },
       "day": "2026-12-29",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-29T22:22:23.637044648Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -158687,8 +158827,12 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-343g-5v7x-x325": {
@@ -158708,7 +158852,7 @@
         "new_today": false
       },
       "day": "2026-12-08",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-08T02:31:20.958384397Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -158719,9 +158863,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-34x7-hfp2-rc4v": {
       "finding": {
@@ -158776,7 +158924,7 @@
         "new_today": false
       },
       "day": "2026-12-08",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-08T02:31:20.958384397Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -158787,9 +158935,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 4,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-5vw7-xqq4-x9hg": {
       "finding": {
@@ -158808,7 +158960,7 @@
         "new_today": false
       },
       "day": "2026-12-29",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-29T22:22:23.637044648Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -158819,8 +158971,12 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
@@ -158840,7 +158996,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -158851,9 +159007,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-83g3-92jg-28cx": {
       "finding": {
@@ -158980,7 +159140,7 @@
         "new_today": false
       },
       "day": "2026-12-06",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-06T01:53:47.454150417Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -158991,9 +159151,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 7,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
       "finding": {
@@ -159012,7 +159176,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159023,9 +159187,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-9pfw-68pj-348w": {
       "finding": {
@@ -159044,7 +159212,7 @@
         "new_today": false
       },
       "day": "2026-12-29",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-29T22:22:23.637044648Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159055,8 +159223,12 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-9ppj-qmqm-q256": {
@@ -159112,7 +159284,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159123,9 +159295,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-gvrf-jx37-rjv5": {
       "finding": {
@@ -159144,7 +159320,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159155,9 +159331,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-gvwx-54wh-qm9j": {
       "finding": {
@@ -159212,7 +159392,7 @@
         "new_today": false
       },
       "day": "2026-12-29",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-29T22:22:23.637044648Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159223,8 +159403,12 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-hqgx-p3r3-2cfg": {
@@ -159244,7 +159428,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159255,9 +159439,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-mhqm-9wj8-w7r4": {
       "finding": {
@@ -159276,7 +159464,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159287,9 +159475,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-mpg7-vg3p-wc3m": {
       "finding": {
@@ -159308,7 +159500,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159319,9 +159511,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-p96f-8xj2-g85p": {
       "finding": {
@@ -159340,7 +159536,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159351,9 +159547,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-ph3c-p786-j4rp": {
       "finding": {
@@ -159372,7 +159572,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159383,9 +159583,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-qffp-2rhf-9h96": {
       "finding": {
@@ -159440,7 +159644,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159451,9 +159655,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-r292-9mhp-454m": {
       "finding": {
@@ -159616,7 +159824,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159627,9 +159835,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:frontend/package-lock.json:npm:tar:GHSA-xm6h-2993-3ch9": {
       "finding": {
@@ -159648,7 +159860,7 @@
         "new_today": false
       },
       "day": "2026-12-02",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2026-12-02T21:59:48.919310348Z",
       "last_seen": "2026-12-29T22:22:23.637044648Z",
       "resolved_at": null,
@@ -159659,9 +159871,13 @@
         "body_hash": 17710419318341688457,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `frontend/package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "pr": {
+        "number": 7,
+        "url": "https://github.com/National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab/pull/7",
+        "auto_merge": false
+      },
+      "fix_attempts": 10,
+      "note": null
     },
     "National-Cheng-Chi-University-DCT-Dep/siep-microservices-lab:services/llm-reporter/requirements.txt:PyPI:gradio:GHSA-26jh-r8g2-6fpr": {
       "finding": {
@@ -172347,8 +172563,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 10,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 11,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-2h56-6pjq-xv8m": {
       "finding": {
@@ -172379,8 +172595,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-343g-5v7x-x325": {
       "finding": {
@@ -172411,8 +172627,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-3wwj-8j6r-q339": {
       "finding": {
@@ -172443,8 +172659,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-4pf9-5fpx-xmr6": {
       "finding": {
@@ -172475,8 +172691,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-5qxq-cgm8-6j7r": {
       "finding": {
@@ -172507,8 +172723,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 3,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 4,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-5vw7-xqq4-x9hg": {
       "finding": {
@@ -172539,8 +172755,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-6wwr-g865-f46r": {
       "finding": {
@@ -172571,8 +172787,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-72fp-85cc-g945": {
       "finding": {
@@ -172603,8 +172819,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-7c32-79xj-j3jp": {
       "finding": {
@@ -172635,8 +172851,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-9239-v992-p74f": {
       "finding": {
@@ -172667,8 +172883,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 6,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 7,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-98v3-7xjr-fg83": {
       "finding": {
@@ -172699,8 +172915,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-9hmx-4f52-v64x": {
       "finding": {
@@ -172731,8 +172947,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-9pfw-68pj-348w": {
       "finding": {
@@ -172763,8 +172979,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-ffhw-4r4q-5cwv": {
       "finding": {
@@ -172795,8 +173011,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-gvrf-jx37-rjv5": {
       "finding": {
@@ -172827,8 +173043,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-hjrx-998g-jwmr": {
       "finding": {
@@ -172859,8 +173075,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 0,
-      "note": null
+      "fix_attempts": 1,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-hqgx-p3r3-2cfg": {
       "finding": {
@@ -172891,8 +173107,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-jmj2-9c5q-vw73": {
       "finding": {
@@ -172923,8 +173139,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-mhqm-9wj8-w7r4": {
       "finding": {
@@ -172955,8 +173171,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-mpg7-vg3p-wc3m": {
       "finding": {
@@ -172987,8 +173203,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-p96f-8xj2-g85p": {
       "finding": {
@@ -173019,8 +173235,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-ph3c-p786-j4rp": {
       "finding": {
@@ -173051,8 +173267,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-qv2w-fc3h-pm27": {
       "finding": {
@@ -173083,8 +173299,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-rgjp-p5j7-w36x": {
       "finding": {
@@ -173115,8 +173331,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-wpwg-r92p-fjjh": {
       "finding": {
@@ -173147,8 +173363,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tar:GHSA-xm6h-2993-3ch9": {
       "finding": {
@@ -173179,8 +173395,8 @@
         "open": true
       },
       "pr": null,
-      "fix_attempts": 9,
-      "note": "Automatic upgrade to 8.0.2 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
+      "fix_attempts": 10,
+      "note": "Automatic upgrade to 8.1.6 failed in `package-lock.json`: the upgrade did not remove the vulnerable version (version constraint conflict)"
     },
     "cyber-security-dev-dep-mitake-com-tw/boss-s_dyson_clear:package-lock.json:npm:tinypool:GHSA-5gmw-xhrv-c9v3": {
       "finding": {
