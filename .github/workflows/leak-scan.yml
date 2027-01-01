@@ -50,8 +50,15 @@ jobs:
           if [[ ! $BASE =~ ^0+$ ]] && ! have "$BASE"; then
             git fetch -q origin "$BASE" || true
           fi
+          # Rules come from the previous commit, so the commits being scanned
+          # cannot loosen them. Without one, only the default rules apply.
+          config="$RUNNER_TEMP/gitleaks-base.toml"
+          printf '[extend]\nuseDefault = true\n' > "$config"
           if have "$BASE"; then
             range="$BASE..$HEAD_SHA"
+            if git cat-file -e "$BASE:.gitleaks.toml" 2>/dev/null; then
+              git show "$BASE:.gitleaks.toml" > "$config"
+            fi
           else
             # New branch, or the old commit is gone: scan all of its history.
             echo "::warning::no previous commit to compare with; scanning the whole history"
@@ -60,13 +67,24 @@ jobs:
           # Fails here if either end of the range does not resolve.
           count=$(git rev-list --count "$range")
           echo "commits in range: $count"
+          # The checked-out commit must not be able to hide its own findings.
+          rm -rf .gitleaksignore
+          scan() {
+            # --text: read files marked binary or -diff, and files with NUL bytes.
+            gitleaks git --config="$config" --redact=100 --verbose --no-banner --no-color \
+              --ignore-gitleaks-allow --log-opts="--text $1" . 2>&1 | tee "$RUNNER_TEMP/scan.log"
+            # gitleaks exits 0 when git itself errors, after scanning only part.
+            if grep -qaE ' (ERR|FTL) ' "$RUNNER_TEMP/scan.log"; then
+              echo "::error::the scan did not complete, so this is not a clean result"
+              exit 1
+            fi
+          }
           # remerge: also scan what a merge commit adds while resolving conflicts.
-          gitleaks git --redact=100 --verbose --no-banner --no-color --ignore-gitleaks-allow \
-            --log-opts="--diff-merges=remerge $range" . 2>&1 | tee "$RUNNER_TEMP/scan.log"
-          # gitleaks exits 0 when git itself errors, after scanning only part.
-          if grep -qE ' (ERR|FTL) ' "$RUNNER_TEMP/scan.log"; then
-            echo "::error::the scan did not complete, so this is not a clean result"
-            exit 1
+          scan "--diff-merges=remerge $range"
+          # remerge shows nothing for a merge of three or more branches.
+          octopus=$(git rev-list --min-parents=3 "$range" | paste -sd ' ' -)
+          if [ -n "$octopus" ]; then
+            scan "--no-walk --diff-merges=first-parent $octopus"
           fi
 
   run-logs:
@@ -84,8 +102,9 @@ jobs:
           set -euo pipefail
           tmp=$(mktemp -d)
           trap 'rm -rf "$tmp"' EXIT
-          # Classic, app (old and new format) and fine-grained tokens.
-          re='gh[pour]_[A-Za-z0-9]{36,}|ghs_[A-Za-z0-9._-]{36,}|github_pat_[A-Za-z0-9_]{40,}'
+          # Classic, app (old and new format) and fine-grained tokens, and the
+          # base64 "x-access-token:<token>" header that git sends.
+          re='gh[pour]_[A-Za-z0-9]{36,}|ghs_[A-Za-z0-9._-]{36,}|github_pat_[A-Za-z0-9_]{40,}|eC1hY2Nlc3MtdG9rZW46[A-Za-z0-9+/]{48,}'
           since=$(jq -rn 'now - 8 * 86400 | todate')
           gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100&created=%3E%3D$since" \
             --jq '.workflow_runs[] | [.id, .run_attempt, .status, .conclusion // "none"] | @tsv' > "$tmp/runs"
