@@ -1,5 +1,5 @@
 # Every 4 hours, one turn of the resolve loop:
-# verify (merge green fix PRs, rescan, close resolved tickets) → patch (fix PR
+# verify (rescan, close resolved tickets; merging is off) → patch (fix PR
 # branch per repo for anything still open) → ticket (link PRs) → archive days
 # whose findings are all resolved.
 name: vuln-sentinel verify
@@ -30,6 +30,7 @@ jobs:
         with:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: verify
+          auto-merge: "false"
           visibility: ${{ env.VISIBILITY }}
 
       - name: Patch (open/update a fix PR branch per repo)
@@ -37,6 +38,7 @@ jobs:
         with:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: patch
+          auto-merge: "false"
           visibility: ${{ env.VISIBILITY }}
 
       - name: Link PRs in tickets
