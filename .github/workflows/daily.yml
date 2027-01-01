@@ -64,6 +64,7 @@ jobs:
         with:
           token: ${{ secrets.SENTINEL_TOKEN }}
           mode: patch
+          auto-merge: "false"
           visibility: ${{ env.VISIBILITY }}
           dry-run: ${{ inputs.dry-run || 'false' }}
 
@@ -80,8 +81,8 @@ jobs:
             echo "::group::round $round: unresolved=$(unresolved) with-fix-PR=$(pending)"
             if [ "$(unresolved)" -eq 0 ]; then echo "all resolved"; echo "::endgroup::"; break; fi
             sleep $((WAIT * 60))
-            vuln-sentinel verify --visibility "$VISIBILITY"  # merge green PRs, rescan, close resolved tickets
-            vuln-sentinel patch  --visibility "$VISIBILITY"  # fix PR branches for new/regressed findings
+            vuln-sentinel verify --visibility "$VISIBILITY" --auto-merge false  # rescan, close resolved tickets
+            vuln-sentinel patch  --visibility "$VISIBILITY" --auto-merge false  # fix PR branches for new/regressed findings
             vuln-sentinel ticket --visibility "$VISIBILITY"  # link the PRs from their issues
             echo "::endgroup::"
           done
