@@ -1,0 +1,20 @@
+# Used by .github/workflows/leak-scan.yml. All default rules stay on.
+[extend]
+useDefault = true
+
+# The generated state files hold finding keys that end in
+# "<package>:<advisory id>". For a package such as authlib or next-auth the
+# generic-api-key rule reads the advisory id as a secret. Only that shape, only
+# that rule, only in these files.
+[[allowlists]]
+description = "advisory id after a package name in generated finding keys"
+targetRules = ["generic-api-key"]
+condition = "AND"
+paths = [
+  '''^state/findings\.json$''',
+  '''^reports/\d{4}-\d{2}-\d{2}\.json$''',
+]
+regexTarget = "match"
+regexes = [
+  '''^[\w.-]+:(CVE-\d{4}-\d{4,7}|GHSA(-[0-9a-z]{4}){3}|PYSEC-\d{4}-\d{1,6}|RUSTSEC-\d{4}-\d{4})["']?\s*$''',
+]
