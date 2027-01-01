@@ -174430,7 +174430,7 @@
         "new_today": false
       },
       "day": "2027-01-01",
-      "status": "open",
+      "status": "fix_proposed",
       "first_seen": "2027-01-01T01:36:33.230303236Z",
       "last_seen": "2027-01-01T01:36:33.230303236Z",
       "resolved_at": null,
@@ -174441,8 +174441,12 @@
         "body_hash": 4046031293433105114,
         "open": true
       },
-      "pr": null,
-      "fix_attempts": 0,
+      "pr": {
+        "number": 15,
+        "url": "https://github.com/cyber-security-dev-dep-mitake-com-tw/BLE-off-seat-Presence-Lock/pull/15",
+        "auto_merge": false
+      },
+      "fix_attempts": 1,
       "note": null
     },
     "cyber-security-dev-dep-mitake-com-tw/BLE-off-seat-Presence-Lock:Cargo.lock:crates.io:zbus_names:RUSTSEC-2026-0371": {
